@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-07-26",
+  "audit": {
+    "path": "Auditoria/comparabilidad/G0_ADVERSARIAL_AUDIT_H1_2026_07_26.md",
+    "sha256": "e0239d43839806d07e3d7848cd59d3244f4f7d88f97816c3693d401ff05603c0"
+  },
+  "audited_hebra_spec_sha256": "8bc64c715866eefd8b58838dbf025c469b1ae80837e3cce13576b309e5e8231e",
+  "verdict": "revise",
+  "g4_authorized": false,
+  "benchmark_executed": false,
+  "adjudications_integrated": false,
+  "ftd_v1_modified": false,
+  "crosswalk_modified": false,
+  "activation_contract_modified": false,
+  "benchmark_code_modified": false,
+  "hebra_modified": false,
+  "empirical_winner_claimed": false
+}
