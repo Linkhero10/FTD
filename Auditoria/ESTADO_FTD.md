@@ -10,5 +10,4 @@ Actualizado: 2026-07-25.
 | Recall K | cerrado | `Trabajo/candidate_recall_experiment/artifacts/FTD_CANDIDATE_RECALL_REPORT_2026_07_22.md` | conservar K48 |
 | Benchmark comun | implementado, bloqueado | `Trabajo/common_benchmark/COMMON_BENCHMARK_CODE_LOCK_2026_07_23.json` | gold final consensuado de 52 pares |
 | Comparacion FTD-HEBRA | no determinada | crosswalk congelado | ejecutar benchmark comun una vez habilitado |
-| Migracion FARO | en cierre | `Auditoria/migracion/MIGRATION_HASH_AUDIT.json` | retirar origenes tras gate final |
-
+| Migracion FARO | completa | `Auditoria/migracion/MIGRATION_REPORT_2026_07_25.md` | ninguna accion de migracion pendiente |

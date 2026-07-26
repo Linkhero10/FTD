@@ -1,2 +1,1 @@
-{"id":"work-20260725-faro-migration","date":"2026-07-25","status":"in_progress","task":"Consolidate all gpt5.6 FTD trees into standalone FARO V4 project","evidence":"Auditoria/migracion/"}
-
+{"id":"work-20260725-faro-migration","date":"2026-07-25","status":"done","task":"Consolidate all gpt5.6 FTD trees into standalone FARO V4 project","evidence":"Auditoria/migracion/MIGRATION_REPORT_2026_07_25.md","verification":"102 tests; 600/600 source records; 0 hash audit errors"}

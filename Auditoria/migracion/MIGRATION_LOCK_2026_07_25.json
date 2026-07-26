@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "locked_at": "2026-07-26T02:07:58.2628496Z",
+  "project": "FTD-Core",
+  "migration": "gpt5.6 trees to standalone FARO V4",
+  "git_head_before_lock": "23d6507e21fd19c2efc276139458982e4f9ecdcc",
+  "source_records": 600,
+  "canonical_files": 239,
+  "duplicate_aliases": 242,
+  "excluded_caches": 119,
+  "preserved_byte_conflicts": 29,
+  "path_only_transformations": 10,
+  "tests_passed": 102,
+  "quality_gate_score": 100,
+  "original_roots_removed": true,
+  "historical_git_bundles_verified": true,
+  "github_remote_deleted": false,
+  "scientific_parameters_modified": false,
+  "outputs_recomputed": false,
+  "benchmark_executed": false,
+  "empirical_winner_claimed": false,
+  "recommended_k": 48,
+  "artifacts": {
+    "migration_report": {
+      "path": "Auditoria/migracion/MIGRATION_REPORT_2026_07_25.md",
+      "bytes": 2380,
+      "sha256": "f4f60f1bf26933a126d7456b58becab4b3558e369a09648dbfa0ec39ec00c969"
+    },
+    "source_manifest": {
+      "path": "Auditoria/migracion/PRE_MIGRATION_SOURCE_MANIFEST.json",
+      "bytes": 276805,
+      "sha256": "dba0ad201f0e18110d09f030349155e85bda123a476540449835ee5eb915aa4b"
+    },
+    "aliases": {
+      "path": "Auditoria/migracion/path_aliases.csv",
+      "bytes": 72433,
+      "sha256": "5370f901a168c874538b42a82d6bcf315c5bb96748514a671fbf50bd43884c22"
+    },
+    "transformations": {
+      "path": "Auditoria/migracion/PATH_COMPATIBILITY_TRANSFORMATIONS.json",
+      "bytes": 3239,
+      "sha256": "751fdce69d19d1d2a1af08397b821b81b8bdd5ab1633280c4b21eb288d44aac0"
+    },
+    "post_cutover_hash_audit": {
+      "path": "Auditoria/migracion/MIGRATION_HASH_AUDIT_POST_CUTOVER.json",
+      "bytes": 309,
+      "sha256": "40bdbbfbd44db96176d79168b91fa30f593dc827080ef7f6579c4b31b345f855"
+    },
+    "post_cutover_tests": {
+      "path": "Auditoria/migracion/FINAL_TESTS_POST_CUTOVER.txt",
+      "bytes": 5998,
+      "sha256": "4cc6291639dd2d42108d2c4af089d2d8e9629ef8d1abeecbb3484f3474553dad"
+    },
+    "repository_bundles_manifest": {
+      "path": "Fuentes/repositorios_historicos/REPOSITORY_BUNDLES_MANIFEST.json",
+      "bytes": 1333,
+      "sha256": "5a63e6bb47a1872d009f29c34572078f785a3ccf728da1235336b26c2b1f8f59"
+    },
+    "artifact_catalog": {
+      "path": "_FARO/repo_index/artifact_catalog.csv",
+      "bytes": 67708,
+      "sha256": "0213034e48f69a9b77d309928896d2293589cd612b82a9e0b4e8f8faa0ad66c0"
+    },
+    "quality_gate": {
+      "path": "_FARO/07_evaluaciones/faro_quality_gate/quality_gate_summary.md",
+      "bytes": 659,
+      "sha256": "f72058f947287e6287ba5444f1e085e74ed98af285f06e9825957a1193322380"
+    }
+  }
+}

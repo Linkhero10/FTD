@@ -1,0 +1,37 @@
+{
+  "project": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\FTD",
+  "score": 100,
+  "status": "submission",
+  "checks": [
+    {
+      "name": "startup",
+      "status": "pass",
+      "message": "START_HERE.md existe",
+      "impact": 0
+    },
+    {
+      "name": "handoff",
+      "status": "pass",
+      "message": "estado de continuidad: _FARO\\memory-bank\\current-handoff.md",
+      "impact": 0
+    },
+    {
+      "name": "evidence_trace",
+      "status": "info",
+      "message": "sin entregables detectados; trazabilidad no exigida",
+      "impact": 0
+    },
+    {
+      "name": "observer_export",
+      "status": "info",
+      "message": "sin observatorio FARO en este proyecto",
+      "impact": 0
+    },
+    {
+      "name": "review_trace",
+      "status": "info",
+      "message": "sin revision externa registrada",
+      "impact": 0
+    }
+  ]
+}
