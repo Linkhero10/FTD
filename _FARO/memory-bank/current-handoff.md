@@ -14,3 +14,7 @@ una sola vez sin recalibrar FTD.
 
 Antes de continuar: leer `START_HERE.md`, `Auditoria/ESTADO_FTD.md` y el lock
 del benchmark. No usar una adjudicacion individual como gold.
+
+Correccion 2026-07-26: el evaluador v1.1 conserva cobertura y abstencion como
+diagnosticos separados, pero codifica que las tasas FTD/HEBRA no son comparables.
+Ver `Auditoria/comparabilidad/ADDENDUM_ABSTENCION_NO_COMPARABLE_2026_07_26.md`.

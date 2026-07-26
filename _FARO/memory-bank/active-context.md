@@ -8,4 +8,5 @@
 - El benchmark comun requiere el mismo gold y unidad para ambos modelos.
 - B-cubed permanece bloqueado sin `gold_process_id` exhaustivo.
 - No existe superioridad empirica demostrada.
-
+- La abstencion FTD/HEBRA se reporta solo por separado: sus tasas no representan
+  el mismo constructo y no admiten ranking ni diferencia de calidad.

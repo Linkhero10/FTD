@@ -86,6 +86,12 @@ def coverage_diagnostics(
     return {
         "FTD": _system_coverage(ftd_assignments, normalized_ids),
         "HEBRA": _system_coverage(hebra_assignments, normalized_ids),
+        "construct_comparison": {
+            "raw_rates_directly_comparable": False,
+            "FTD": "decision_posterior_por_soporte_y_margen",
+            "HEBRA": "ausencia_upstream_de_llm_project_name_propagada_por_asignacion",
+            "allowed_use": "descripcion_separada_sin_ranking_ni_delta_de_calidad",
+        },
     }
 
 
@@ -132,4 +138,3 @@ def pair_assignment_counts(audit: pd.DataFrame) -> dict[str, int]:
         assigned = int(bool(row["assigned_a"])) + int(bool(row["assigned_b"]))
         counts[("zero_assigned", "one_assigned", "two_assigned")[assigned]] += 1
     return counts
-

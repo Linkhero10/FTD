@@ -142,6 +142,8 @@ def run_benchmark(
             "strict_positive": "mismo_proceso_especifico",
             "related_converted_to_identity": False,
             "pairwise_transitive_closure_used": False,
+            "abstention_rates_directly_comparable": False,
+            "abstention_quality_ranking_allowed": False,
         },
     }
     pair_audit = _pair_audit_wide(gold_pairs, ftd_audit, hebra_audit)

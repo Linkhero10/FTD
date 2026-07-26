@@ -85,6 +85,12 @@ def test_coverage_preserves_distinct_abstention_causes():
     assert result["HEBRA"]["abstention_reasons"] == {
         "SIN_SUBHILO_ESPECIFICO": 1
     }
+    assert result["construct_comparison"] == {
+        "raw_rates_directly_comparable": False,
+        "FTD": "decision_posterior_por_soporte_y_margen",
+        "HEBRA": "ausencia_upstream_de_llm_project_name_propagada_por_asignacion",
+        "allowed_use": "descripcion_separada_sin_ranking_ni_delta_de_calidad",
+    }
 
 
 def test_fragmentation_separates_different_units_from_abstention():
@@ -129,4 +135,3 @@ def test_overaggregation_keeps_non_strict_gold_categories_separate():
         "no_relacionado": 1,
     }
     assert result["indeterminate_sensitivity"] == 1
-

@@ -57,7 +57,8 @@ package is locked.
 - strict pairwise precision, recall and F1;
 - conditional pairwise metrics among jointly assigned documents;
 - coassignment agreement and Jaccard;
-- document coverage and distinct abstention causes;
+- document coverage and distinct abstention causes, reported descriptively by
+  system; raw abstention rates are **not** a common quality construct;
 - false fragmentation separated into different units, one unassigned and
   both unassigned;
 - overaggregation separated by macroprocess, thematic relation and unrelated
@@ -68,6 +69,12 @@ package is locked.
 Pairwise classes are never converted to document classes through connected
 components or transitive closure. With pairwise-only gold, B-cubed is recorded
 as `blocked_missing_exhaustive_gold_process_id`.
+
+FTD abstains after graph construction using support and margin. HEBRA v3's
+assignment layer propagates an empty upstream `llm_project_name`. The evaluator
+therefore emits both rates and their causes for traceability, plus an explicit
+`raw_rates_directly_comparable=false` guard. It does not calculate a comparative
+abstention advantage or a shared risk-coverage curve.
 
 ## Synthetic verification
 

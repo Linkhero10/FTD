@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.1",
+  "manifest_path": "COMMON_BENCHMARK_CODE_MANIFEST_V1_1_2026_07_26.json",
+  "manifest_sha256": "3b1724b5eb94ad96b22334347e2e8c9d53045bd2115129bf6079fda9b1d57e81",
+  "benchmark_executed": false,
+  "ftd_k48_modified": false,
+  "hebra_outputs_modified": false,
+  "published_crosswalk_modified": false,
+  "gold_present": false,
+  "abstention_rates_directly_comparable": false,
+  "empirical_winner_claimed": false
+}

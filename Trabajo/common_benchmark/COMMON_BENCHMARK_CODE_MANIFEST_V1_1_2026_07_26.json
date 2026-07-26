@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.1",
+  "generated_on": "2026-07-26",
+  "benchmark_executed": false,
+  "revision_scope": "abstention_construct_guard_only",
+  "artifacts": {
+    "Trabajo/common_benchmark/README.md": {
+      "bytes": 3773,
+      "sha256": "13a60cc460f278818a7495b3347c11478e3f20ff0ba1b550ae97a35fc2948c84"
+    },
+    "Trabajo/common_benchmark/src/ftd_hebra_benchmark/diagnostics.py": {
+      "bytes": 4853,
+      "sha256": "98de4acfbd8733f25c340ee7fdf49db2e36ec839be77561178435ed1e6d44aeb"
+    },
+    "Trabajo/common_benchmark/src/ftd_hebra_benchmark/runner.py": {
+      "bytes": 7838,
+      "sha256": "98e0321a53b2260b58aaa8875409bd7cfdb3cf54bd5df1e23a1f001f4a920567"
+    },
+    "Trabajo/common_benchmark/tests/test_diagnostics.py": {
+      "bytes": 4118,
+      "sha256": "d646bcf5d0a5a143fcb7953e08f516d90676ce5e55c5d877bd63aaa564b359bb"
+    },
+    "Auditoria/comparabilidad/ADDENDUM_ABSTENCION_NO_COMPARABLE_2026_07_26.md": {
+      "bytes": 1309,
+      "sha256": "d651441c9d452afab07430b797300a2462468fdf908b3a10f14ea7fcd2994ca2"
+    }
+  }
+}
