@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "created_on": "2026-07-26",
+  "artifact": {
+    "path": "Auditoria/comparabilidad/FTD_CONSTRUCT_BASELINE_FOR_G0_2026_07_26.md",
+    "sha256": "a06a1e5ebcd0e29814f8cdff953d0733589242d838a7be2e2d23502f928c45c9"
+  },
+  "status": "awaiting_claude_h1_specification",
+  "purpose": "independent_ftd_baseline_for_adversarial_comparability_audit",
+  "benchmark_executed": false,
+  "adjudications_integrated": false,
+  "activation_contract_modified": false,
+  "crosswalk_modified": false,
+  "ftd_v1_modified": false,
+  "hebra_modified": false,
+  "empirical_winner_claimed": false
+}
