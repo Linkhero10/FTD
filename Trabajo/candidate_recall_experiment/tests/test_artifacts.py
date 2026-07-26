@@ -5,10 +5,12 @@ import json
 from pathlib import Path
 
 import pandas as pd
+from shared.ftd_paths import FTDPaths
 
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = ROOT / "artifacts"
+PATHS = FTDPaths.from_start(ROOT)
 
 
 def read_json(name: str) -> dict:
@@ -93,6 +95,5 @@ def test_experiment_lock_preserves_original_layers():
     assert lock["empirical_superiority_claimed"] is False
     assert lock["production_version_claimed"] is False
     for key in ("manifest", "report", "results_csv", "failure_funnel", "reference_union"):
-        path = Path(lock[key]["path"])
+        path = PATHS.resolve_historical_path(Path(lock[key]["path"]))
         assert hashlib.sha256(path.read_bytes()).hexdigest() == lock[key]["sha256"]
-

@@ -4,6 +4,11 @@
   "scientific_parameters_modified": false,
   "historical_bytes_preserved_in_git_bundles": true,
   "transformations": {
+    "Trabajo/candidate_recall_experiment/tests/test_artifacts.py": {
+      "before_sha256": "5771e426a8b1b7b16222dfc0dbb7ab75d67db1659e7f982d73194bfe91f2eed3",
+      "after_sha256": "ad7d893e7cf0e5fc48828ccd49f24b7d1e2a042f5e93dfefcf51403f950e28fe",
+      "change_class": "path_only_compatibility"
+    },
     "Trabajo/candidate_recall_experiment/scripts/build_candidate_recall_gold.py": {
       "before_sha256": "e63cad1c71ca41cbd8282feff96d2061ab0bd9eddc27c12ac29a42373b06f030",
       "after_sha256": "3b172f232a2bac61915ca1a0dfb1eae9219e05bc2024991af01a48e7eb7648be",

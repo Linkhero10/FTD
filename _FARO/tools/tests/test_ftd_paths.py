@@ -1,4 +1,5 @@
 from pathlib import Path
+import csv
 
 from shared.ftd_paths import FTDPaths, find_ftd_root
 
@@ -37,3 +38,40 @@ def test_rejects_paths_outside_an_ftd_project(tmp_path):
     else:
         raise AssertionError("path outside FTD was accepted")
 
+
+def test_resolves_removed_legacy_path_through_migration_ledger(tmp_path):
+    root = tmp_path / "competition" / "FTD"
+    (root / "_FARO").mkdir(parents=True)
+    canonical = root / "Trabajo" / "v1" / "result.json"
+    canonical.parent.mkdir(parents=True)
+    canonical.write_text("result", encoding="utf-8")
+    ledger = root / "Auditoria" / "migracion" / "source_to_canonical.csv"
+    ledger.parent.mkdir(parents=True)
+    with ledger.open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(
+            stream,
+            fieldnames=[
+                "source_root",
+                "source_relative_path",
+                "canonical_path",
+            ],
+        )
+        writer.writeheader()
+        writer.writerow(
+            {
+                "source_root": "gpt5.6sol_github_public",
+                "source_relative_path": "v1/result.json",
+                "canonical_path": "Trabajo/v1/result.json",
+            }
+        )
+    historical = (
+        tmp_path
+        / "old"
+        / "gpt5.6sol_github_public"
+        / "v1"
+        / "result.json"
+    )
+
+    paths = FTDPaths.from_start(root)
+
+    assert paths.resolve_historical_path(historical) == canonical

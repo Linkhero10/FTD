@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "passed": true,
+  "records": 600,
+  "unique_canonical_hash_paths_checked": 239,
+  "counts": {
+    "canonical_copy": 210,
+    "duplicate_alias": 242,
+    "excluded_cache": 119,
+    "preserved_path_conflict": 29
+  },
+  "authorized_transformations": 10,
+  "errors": []
+}
