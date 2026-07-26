@@ -1,0 +1,3 @@
+{"id":"ftd-migration-path-depth","date":"2026-07-25","status":"resolved","symptom":"M0/M1 and candidate recall tests failed after relocation","root_cause":"historical scripts inferred project roots from fixed parent depth","fix":"Trabajo/shared/ftd_paths.py plus nine path-only transformations","evidence":"Auditoria/migracion/PATH_COMPATIBILITY_TRANSFORMATIONS.json"}
+{"id":"ftd-migration-byte-precedence","date":"2026-07-25","status":"resolved","symptom":"candidate recall frozen hash test selected CRLF development copy","root_cause":"delivery copy was encountered before runtime v1 and raw hashes distinguish line endings","fix":"published runtime paths receive canonical precedence","evidence":"_FARO/tools/tests/test_migrate_ftd.py"}
+

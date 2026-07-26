@@ -1,0 +1,18 @@
+schema_version: 1
+contracts:
+  migration_source_manifest:
+    path: Auditoria/migracion/PRE_MIGRATION_SOURCE_MANIFEST.json
+    generator: _FARO/tools/migrate_ftd.py
+    immutable_after_cutover: true
+  migration_hash_audit:
+    path: Auditoria/migracion/MIGRATION_HASH_AUDIT.json
+    generator: _FARO/tools/audit_ftd.py
+  artifact_catalog:
+    path: _FARO/repo_index/artifact_catalog.csv
+    source: Auditoria/migracion/PRE_MIGRATION_SOURCE_MANIFEST.json
+  common_benchmark_lock:
+    path: Trabajo/common_benchmark/COMMON_BENCHMARK_CODE_LOCK_2026_07_23.json
+    required_state:
+      benchmark_executed: false
+      expected_gold_sha256: null
+

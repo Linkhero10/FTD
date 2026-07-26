@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.playwright-cli/
+_FARO/context/generated/
+Auditoria/migracion/attempt_*/
+

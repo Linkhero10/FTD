@@ -1,0 +1,4 @@
+{"id":"ftd-d006","date":"2026-07-25","status":"confirmed","decision":"migrate_to_standalone_faro_v4","reason":"four overlapping gpt5.6 trees obscured provenance and completion state","evidence":"Auditoria/migracion/PRE_MIGRATION_SOURCE_MANIFEST.json"}
+{"id":"ftd-d007","date":"2026-07-25","status":"confirmed","decision":"published_frozen_v1_is_canonical","reason":"candidate recall regression contract requires its byte hashes","evidence":"Trabajo/candidate_recall_experiment/tests/test_gold.py"}
+{"id":"ftd-d008","date":"2026-07-25","status":"confirmed","decision":"path_only_compatibility_overlay","reason":"FARO depth changed root discovery without changing scientific logic","evidence":"Auditoria/migracion/PATH_COMPATIBILITY_TRANSFORMATIONS.json"}
+

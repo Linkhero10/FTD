@@ -1,0 +1,5 @@
+{"id":"ftd-v1","status":"frozen","result":"baseline","evidence":"Trabajo/v1/outputs/final_manifest.json"}
+{"id":"ftd-m0-m1","status":"closed_not_promoted","result":"formal correction did not validate production M1","evidence":"Trabajo/candidate_recall_experiment/artifacts/M0_M1_EXTERNAL_VALIDATION_2026_07_22.json"}
+{"id":"ftd-candidate-recall-k","status":"closed","result":"K48 retained","evidence":"Trabajo/candidate_recall_experiment/artifacts/FTD_CANDIDATE_RECALL_REPORT_2026_07_22.md"}
+{"id":"ftd-common-benchmark","status":"blocked_not_executed","result":null,"evidence":"Trabajo/common_benchmark/COMMON_BENCHMARK_CODE_LOCK_2026_07_23.json"}
+

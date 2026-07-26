@@ -1,0 +1,26 @@
+schema_version: 1
+nodes:
+  - id: canonical_corpus
+    location: external_universidad_project
+  - id: ftd_v1
+    path: Trabajo/v1
+    depends_on: [canonical_corpus]
+    produces: [links, trajectories, abstentions, dashboard]
+  - id: phase2_replica
+    path: Trabajo/phase2_replica
+    depends_on: [ftd_v1]
+    produces: [provisional_performance, cross_replica_report]
+  - id: m0_m1
+    path: Trabajo/v2_m1_experimental
+    depends_on: [ftd_v1]
+    produces: [causal_margin_comparison]
+  - id: candidate_recall
+    path: Trabajo/candidate_recall_experiment
+    depends_on: [ftd_v1, m0_m1]
+    produces: [k_comparison, failure_funnel, k48_decision]
+  - id: common_benchmark
+    path: Trabajo/common_benchmark
+    depends_on: [ftd_v1, candidate_recall, final_consensus_gold_52]
+    produces: [pairwise_metrics, diagnostics, containment]
+    gate: blocked_until_final_consensus_gold_sha256
+

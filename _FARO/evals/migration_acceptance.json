@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "required_source_records": 600,
+  "required_test_suites": [
+    "ftd_v1",
+    "m0_m1",
+    "candidate_recall",
+    "common_benchmark",
+    "faro_tools"
+  ],
+  "required_guards": {
+    "benchmark_executed": false,
+    "empirical_winner_claimed": false,
+    "v1_scientific_parameters_modified": false
+  }
+}
+

@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "updated": "2026-07-25",
+  "empirical_winner": null,
+  "recommended_configuration": "FTD-Core v1 with K48",
+  "components": {
+    "ftd_v1": "frozen",
+    "phase2_replica": "frozen_provisional_ai",
+    "m0_m1": "closed_not_promoted",
+    "candidate_recall": "closed_k48_recommended",
+    "common_benchmark": "blocked_waiting_final_consensus_gold"
+  },
+  "next_gate": "final consensus gold for the 52 HEBRA v3 blind pairs"
+}
+

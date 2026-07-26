@@ -1,0 +1,34 @@
+schema_version: 1
+project_id: ftd_core
+name: FTD-Core
+root_layout: faro_v4
+parent_project: universidad_conflictos
+status: active_frozen_baseline
+entrypoint: START_HERE.md
+zones:
+  sources: Fuentes
+  work: Trabajo
+  products: Productos
+  audit: Auditoria
+  infrastructure: _FARO
+modules:
+  - id: ftd_v1
+    path: Trabajo/v1
+    status: frozen
+  - id: phase2_replica
+    path: Trabajo/phase2_replica
+    status: frozen
+  - id: m0_m1
+    path: Trabajo/v2_m1_experimental
+    status: experimental_not_promoted
+  - id: candidate_recall
+    path: Trabajo/candidate_recall_experiment
+    status: frozen_k48_recommended
+  - id: common_benchmark
+    path: Trabajo/common_benchmark
+    status: blocked_waiting_final_gold
+constraints:
+  empirical_winner_claimed: false
+  benchmark_executed: false
+  recommended_k: 48
+
