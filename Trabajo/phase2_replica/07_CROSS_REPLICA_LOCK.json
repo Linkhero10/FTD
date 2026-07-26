@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-07-22",
+  "mode": "read_only_cross_replication",
+  "ftd_v1_lock": "05_FTD_CORE_V1_PERFORMANCE_LOCK.json",
+  "competitor_commit": "cf5ab5e",
+  "ensemble_designed": false,
+  "code_modified": false,
+  "report": {
+    "path": "06_CROSS_REPLICA_HEBRA_2026_07_22.md",
+    "bytes": 9966,
+    "sha256": "3e299b8e44de2987d7d5a6f34fd457e840d93470d1c276a18526c9695c5df47b"
+  }
+}

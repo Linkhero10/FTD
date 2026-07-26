@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "evidence_class": "independent_expert_ai_adjudication",
+  "human_validation": false,
+  "strict_positive_definition": "mismo_proceso only",
+  "related_policy": "reported separately; never a clean success",
+  "indeterminate_policy": {
+    "primary": "excluded from denominator",
+    "sensitivity": "included as error",
+    "observed_count": 0
+  },
+  "isolation_policy": {
+    "explicit_aislado_correcto": 0,
+    "explicit_pertenece_a_un_proceso": 0,
+    "same_process_abstention_proxy": 15,
+    "warning": "no_relacionado for one sampled pair does not prove aislado_correcto"
+  },
+  "source_hashes": {
+    "adjudication_csv": "3a36097571e9b31ebbcc861f1c350946a798c5741eeae955018a6a27f0ed7fd5",
+    "sealed_key": "8c6dce40a129446ff775cbbd7a7e8877b2a2e4579e86c9d824491921122c3713",
+    "blind_sample": "3eae0f8180d081b5a9be7ece59f322a0bea7296e16201bc0562ba0d7e0db61b9"
+  },
+  "counts_by_stratum": {
+    "abstention": {
+      "mismo_proceso": 15,
+      "no_relacionado": 1,
+      "relacionado": 4
+    },
+    "boundary": {
+      "mismo_proceso": 3,
+      "no_relacionado": 1,
+      "relacionado": 16
+    },
+    "internal": {
+      "mismo_proceso": 18,
+      "no_relacionado": 0,
+      "relacionado": 2
+    }
+  },
+  "primary_metrics": {
+    "internal_strict_identity": {
+      "successes": 18,
+      "total": 20,
+      "rate": 0.9,
+      "ci95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "interval": "Wilson 95%"
+    },
+    "internal_related_mixing": {
+      "successes": 2,
+      "total": 20,
+      "rate": 0.1,
+      "ci95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "interval": "Wilson 95%"
+    },
+    "boundary_strict_nonidentity": {
+      "successes": 17,
+      "total": 20,
+      "rate": 0.85,
+      "ci95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "interval": "Wilson 95%"
+    },
+    "boundary_clean_nonrelated": {
+      "successes": 1,
+      "total": 20,
+      "rate": 0.05,
+      "ci95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "interval": "Wilson 95%"
+    },
+    "fragmentation": {
+      "successes": 3,
+      "total": 20,
+      "rate": 0.15,
+      "ci95": [
+        0.052368745896216595,
+        0.36041886474075696
+      ],
+      "interval": "Wilson 95%"
+    },
+    "overabstention_strict_identity": {
+      "successes": 15,
+      "total": 20,
+      "rate": 0.75,
+      "ci95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "interval": "Wilson 95%"
+    },
+    "abstention_related": {
+      "successes": 4,
+      "total": 20,
+      "rate": 0.2,
+      "ci95": [
+        0.08065766257979806,
+        0.41601743225189364
+      ],
+      "interval": "Wilson 95%"
+    },
+    "nonabstained_strict_binary_accuracy": {
+      "successes": 35,
+      "total": 40,
+      "rate": 0.875,
+      "ci95": [
+        0.738878801611489,
+        0.945404997490546
+      ],
+      "interval": "Wilson 95%"
+    },
+    "nonabstained_clean_exact_rate": {
+      "successes": 19,
+      "total": 40,
+      "rate": 0.475,
+      "ci95": [
+        0.329354701126789,
+        0.6250263789330753
+      ],
+      "interval": "Wilson 95%"
+    }
+  },
+  "indeterminate_as_error_sensitivity": {
+    "internal_strict_identity": {
+      "successes": 18,
+      "total": 20,
+      "rate": 0.9,
+      "ci95": [
+        0.6989663547715128,
+        0.9721335187862319
+      ],
+      "interval": "Wilson 95%"
+    },
+    "internal_related_mixing": {
+      "successes": 2,
+      "total": 20,
+      "rate": 0.1,
+      "ci95": [
+        0.027866481213768224,
+        0.3010336452284873
+      ],
+      "interval": "Wilson 95%"
+    },
+    "boundary_strict_nonidentity": {
+      "successes": 17,
+      "total": 20,
+      "rate": 0.85,
+      "ci95": [
+        0.6395811352592431,
+        0.9476312541037835
+      ],
+      "interval": "Wilson 95%"
+    },
+    "boundary_clean_nonrelated": {
+      "successes": 1,
+      "total": 20,
+      "rate": 0.05,
+      "ci95": [
+        0.008881448800795402,
+        0.23613119344674205
+      ],
+      "interval": "Wilson 95%"
+    },
+    "fragmentation": {
+      "successes": 3,
+      "total": 20,
+      "rate": 0.15,
+      "ci95": [
+        0.052368745896216595,
+        0.36041886474075696
+      ],
+      "interval": "Wilson 95%"
+    },
+    "overabstention_strict_identity": {
+      "successes": 15,
+      "total": 20,
+      "rate": 0.75,
+      "ci95": [
+        0.531299122381256,
+        0.8881382985923343
+      ],
+      "interval": "Wilson 95%"
+    },
+    "abstention_related": {
+      "successes": 4,
+      "total": 20,
+      "rate": 0.2,
+      "ci95": [
+        0.08065766257979806,
+        0.41601743225189364
+      ],
+      "interval": "Wilson 95%"
+    },
+    "nonabstained_strict_binary_accuracy": {
+      "successes": 35,
+      "total": 40,
+      "rate": 0.875,
+      "ci95": [
+        0.738878801611489,
+        0.945404997490546
+      ],
+      "interval": "Wilson 95%"
+    },
+    "nonabstained_clean_exact_rate": {
+      "successes": 19,
+      "total": 40,
+      "rate": 0.475,
+      "ci95": [
+        0.329354701126789,
+        0.6250263789330753
+      ],
+      "interval": "Wilson 95%"
+    }
+  },
+  "error_counts": {
+    "internal_identity_supported": 18,
+    "boundary_related_not_identity": 16,
+    "overabstention_belongs_to_process": 15,
+    "abstention_related_not_identity": 4,
+    "false_negative_fragmentation": 3,
+    "false_positive_related_mixing": 2,
+    "abstention_nonrelated_pair_not_proven_isolation": 1,
+    "boundary_clean_nonrelated": 1
+  },
+  "frozen_model": {
+    "name": "FTD-Core v1",
+    "published_commit": "8391b83",
+    "parameters_changed": false,
+    "clustering_changed": false
+  }
+}

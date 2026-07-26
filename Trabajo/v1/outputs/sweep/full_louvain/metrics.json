@@ -1,0 +1,14 @@
+{
+  "documents": 3742,
+  "assigned": 2082,
+  "abstained": 1660,
+  "coverage": 0.5563869588455371,
+  "trajectories": 53,
+  "evaluated_documents": 2082,
+  "cohesion": 0.8931193351745605,
+  "margin": 0.031360603868961334,
+  "valid_dates": 3742,
+  "accepted_links": 48077,
+  "named_signature_coverage": 0.9994655264564404,
+  "place_signature_coverage": 0.9591127739176911
+}

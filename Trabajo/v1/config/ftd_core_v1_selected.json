@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "model": "FTD-Core",
+  "selection_status": "selected_by_automated_diagnostics_pending_blind_human_review",
+  "expected_rows": 3742,
+  "inputs": {
+    "corpus": "01_bases_de_datos/03_refiltro_api_qwen_y_base_actual/06_base_actual_fusionada_3742_incluidas.csv",
+    "embeddings": "04_embeddings/01_embeddings_canonicos/active_corpus_embeddings_3742.npz",
+    "embedding_manifest": "04_embeddings/01_embeddings_canonicos/active_corpus_embeddings_3742.manifest.json",
+    "families": "09_metodologia/faro_model_research/promoted_family_assignments.csv"
+  },
+  "max_gap_days": 1095,
+  "nearest_neighbors": 48,
+  "strict_semantic": 0.84,
+  "moderate_semantic": 0.68,
+  "minimum_score": 0.57,
+  "minimum_edge_score": 0.58,
+  "weights": {
+    "semantic": 0.55,
+    "named": 0.15,
+    "place": 0.15,
+    "lexical": 0.10,
+    "time": 0.05
+  },
+  "channels": ["named", "places", "lexical"],
+  "family_gate": false,
+  "mechanism": "louvain",
+  "min_support": 5,
+  "min_margin": 0.02,
+  "seed": 123,
+  "max_features": 6000,
+  "top_terms": 12
+}

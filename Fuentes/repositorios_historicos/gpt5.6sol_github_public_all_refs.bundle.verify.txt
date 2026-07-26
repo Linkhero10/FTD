@@ -1,0 +1,10 @@
+The bundle contains these 6 refs:
+4b92cc548acebf55697e60686d4023b56af37712 refs/heads/codex/ftd-candidate-recall
+3d284d14a491427cf8db2bb631b250e22cb8cb75 refs/heads/main
+3d284d14a491427cf8db2bb631b250e22cb8cb75 refs/remotes/origin/HEAD
+4b92cc548acebf55697e60686d4023b56af37712 refs/remotes/origin/codex/ftd-candidate-recall
+3d284d14a491427cf8db2bb631b250e22cb8cb75 refs/remotes/origin/main
+4b92cc548acebf55697e60686d4023b56af37712 HEAD
+The bundle records a complete history.
+The bundle uses this hash algorithm: sha1
+D:/Analisis conflictos/01_proyecto_universidad/09_metodologia/faro_model_research/competition/FTD/Fuentes/repositorios_historicos/gpt5.6sol_github_public_all_refs.bundle is okay

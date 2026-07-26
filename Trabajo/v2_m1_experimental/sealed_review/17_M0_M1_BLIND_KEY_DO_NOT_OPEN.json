@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "sealed": true,
+  "adjudication_executed": false,
+  "cases": [
+    {
+      "case_id": "BLINDDOC-895857D00096",
+      "document_id": "3078",
+      "candidate_community": "T0001",
+      "representative_document_ids": [
+        "3370",
+        "687",
+        "5739",
+        "658"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-AC8FF9E52C0A",
+      "document_id": "1958",
+      "candidate_community": "T0009",
+      "representative_document_ids": [
+        "1064",
+        "2199",
+        "1169",
+        "2094"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-2FB70DA53028",
+      "document_id": "1407",
+      "candidate_community": "T0017",
+      "representative_document_ids": [
+        "1088",
+        "2217",
+        "135",
+        "189"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-5F6933EDC7B4",
+      "document_id": "1953",
+      "candidate_community": "T0017",
+      "representative_document_ids": [
+        "1088",
+        "2217",
+        "135",
+        "189"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-8F70F625D359",
+      "document_id": "11609",
+      "candidate_community": "T0089",
+      "representative_document_ids": [
+        "15344",
+        "2222",
+        "19043",
+        "19052"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-C2BE25D1D08F",
+      "document_id": "2928",
+      "candidate_community": "T0089",
+      "representative_document_ids": [
+        "15344",
+        "2222",
+        "19043",
+        "19052"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-71AA25BEA63A",
+      "document_id": "7081",
+      "candidate_community": "T0089",
+      "representative_document_ids": [
+        "15344",
+        "2222",
+        "19043",
+        "19052"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-7DB27950E54A",
+      "document_id": "11799",
+      "candidate_community": "T0101",
+      "representative_document_ids": [
+        "2435",
+        "837",
+        "2788",
+        "851"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-00817608C58E",
+      "document_id": "6754",
+      "candidate_community": "T0115",
+      "representative_document_ids": [
+        "3212",
+        "6749",
+        "3206",
+        "6724"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-C03011AD5824",
+      "document_id": "1611",
+      "candidate_community": "T0207",
+      "representative_document_ids": [
+        "1663",
+        "1682",
+        "2043",
+        "2049"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-237840C8D582",
+      "document_id": "1962",
+      "candidate_community": "T0207",
+      "representative_document_ids": [
+        "1663",
+        "1682",
+        "2043",
+        "2049"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-13D23323C67E",
+      "document_id": "7376",
+      "candidate_community": "T0222",
+      "representative_document_ids": [
+        "3947",
+        "3984",
+        "6944",
+        "15996"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-544896729750",
+      "document_id": "15492",
+      "candidate_community": "T0240",
+      "representative_document_ids": [
+        "16324",
+        "4724",
+        "5328",
+        "5591"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-CDB3DF3FEC18",
+      "document_id": "16798",
+      "candidate_community": "T0298",
+      "representative_document_ids": [
+        "1729",
+        "1741",
+        "1734",
+        "1745"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    },
+    {
+      "case_id": "BLINDDOC-B01F4DA82C69",
+      "document_id": "3955",
+      "candidate_community": "T0708",
+      "representative_document_ids": [
+        "3948",
+        "3963",
+        "3938",
+        "3939"
+      ],
+      "state_m0": "abstain_low_margin",
+      "state_m1": "assigned",
+      "state_change": "abstinent_to_assigned"
+    }
+  ]
+}

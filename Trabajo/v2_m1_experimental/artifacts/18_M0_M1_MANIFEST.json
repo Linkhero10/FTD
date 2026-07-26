@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "model": "FTD-Core v2-M1 experimental",
+  "generated_at": "2026-07-22",
+  "base_project_commit": "e01b6da5b4f319f33ca043b996c088469302109f",
+  "experimental_commit": "ccb5b906577a1a6247bdcff1e8461ecc96ee383d",
+  "parameters_unchanged": {
+    "nearest_neighbors": 48,
+    "minimum_edge_score": 0.58,
+    "min_support": 5,
+    "min_margin": 0.02,
+    "seed": 123,
+    "max_gap_days": 1095,
+    "mechanism": "louvain"
+  },
+  "source_artifacts": {
+    "09_metodologia/faro_model_research/competition/gpt5.6sol/config/ftd_core_v1_selected.json": {
+      "bytes": 1058,
+      "sha256": "cebd8c6c3546c2d705ba5f96bcb95e34f459f115e493566e85cd7a86de57c8de"
+    },
+    "09_metodologia/faro_model_research/competition/gpt5.6sol/outputs/selected/links.csv": {
+      "bytes": 5898075,
+      "sha256": "aa851f675d0c1a69e1f09b534989aeb1ebe7688db4a9cca331a5d54d348f49ab"
+    },
+    "09_metodologia/faro_model_research/competition/gpt5.6sol/outputs/selected/assignments.csv": {
+      "bytes": 283881,
+      "sha256": "524f4a05b20f37cb42d942107434341b284c1f30c5b830bc65e417f473a0fef9"
+    },
+    "01_bases_de_datos/03_refiltro_api_qwen_y_base_actual/06_base_actual_fusionada_3742_incluidas.csv": {
+      "bytes": 50263462,
+      "sha256": "1caf340dfd44622df0998d7e94090a84c534587d1440d7002325f8e519e7ca2f"
+    },
+    "09_metodologia/faro_model_research/promoted_family_assignments.csv": {
+      "bytes": 233361,
+      "sha256": "713ab29d4a2a176c9daaa89a4a134b0b6ba05677192297fdd3321d64a0ca0b8e"
+    }
+  },
+  "generated_artifacts": {
+    "12_M0_M1_IMPLEMENTATION_NOTE.md": {
+      "bytes": 3879,
+      "sha256": "8a9cfd7daedfceb8fa5afd35774cc60e4f34ebc204932d168acad68e46a8d457"
+    },
+    "13_M0_M1_DOCUMENT_LEVEL_CHANGES.csv": {
+      "bytes": 755263,
+      "sha256": "1a792b571a3b88c12b0cdf4a386413b3b3f807fe05cb7b4e69246455d3241315"
+    },
+    "14_M0_M1_AGGREGATE_METRICS.json": {
+      "bytes": 380487,
+      "sha256": "12bffc72de3c556af80bb4a16b05ec27d557b762733765d22fce6b2470ae5f68"
+    },
+    "15_M0_M1_STABILITY_REPORT.md": {
+      "bytes": 3557,
+      "sha256": "a5c3c7a82e290663a59d6a548b3a77d3da7b8d9233716201227865d3563ea215"
+    },
+    "16_M0_M1_BLIND_REVIEW_SHEET.json": {
+      "bytes": 466336,
+      "sha256": "bf75c4bfefd028a946786880af97b7bafeec63e32d39842b3bc04dcb820b16dd"
+    },
+    "17_M0_M1_BLIND_KEY_DO_NOT_OPEN.json": {
+      "bytes": 5554,
+      "sha256": "177bb08a45ae82cd44d1ada68a549222cabca03064a69e60563d82efab650fea"
+    }
+  },
+  "partition_identical_bitwise": true,
+  "partition_sha256": "c56050e5604c845d6c6b196bc2563684c4e171010168e4cbc12dda53d5f10d02",
+  "adjudication_executed": false,
+  "empirical_winner_claimed": false,
+  "blind_integration_rules": {
+    "strict_positive": "asignacion_correcta",
+    "incorrect_or_should_abstain": [
+      "asignacion_incorrecta",
+      "debe_abstener"
+    ],
+    "main_denominator": "exclude_indeterminado",
+    "sensitivity": "count_indeterminado_as_error",
+    "related_not_automatically_correct": true,
+    "preserve_individual_adjudications": true,
+    "ai_consensus_label": "provisional_multi_ai_consensus_not_human_gold"
+  }
+}

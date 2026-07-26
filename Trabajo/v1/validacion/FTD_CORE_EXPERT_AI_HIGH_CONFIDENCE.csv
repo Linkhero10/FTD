@@ -1,0 +1,40 @@
+﻿review_item_id,expert_ai_verdict,expert_ai_confidence,expert_ai_notes,reviewer,evidence_layer,blind_at_decision
+PAIR-0002,mismo_proceso,alta,Duplicado sustantivo del mismo evento y texto.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0003,relacionado,alta,"Misma zona de sacrificio, pero cierre de termoeléctricas AES y cierre de Fundición Ventanas son instalaciones/procesos distintos.",GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0004,mismo_proceso,alta,"Mismo parque eólico y continuidad entre recomendación, aprobación e impugnación.",GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0006,mismo_proceso,alta,Mismo proyecto hídrico de Codelco Andina y mismo hito de ingreso al SEIA.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0007,mismo_proceso,alta,Misma controversia por trazado Kimal-Lo Aguirre en Illapel.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0008,mismo_proceso,alta,Misma demanda ambiental Peine contra Minera Escondida por Tilopozo.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0009,mismo_proceso,alta,Misma controversia jurídico-indígena CORFO/SQM y Convenio 169 en Salar de Atacama.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0010,mismo_proceso,alta,El plan de 40 acciones se presenta como parte directa del cierre de Fundición Ventanas.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0011,mismo_proceso,alta,Mismo despacho legislativo del cierre de Fundición Ventanas.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0012,mismo_proceso,alta,Duplicado del mismo episodio de intoxicación y clausura de La Greda.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0013,mismo_proceso,alta,Misma formulación de cargos a Central Río Picoiquén/Hidroangol.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0014,mismo_proceso,alta,Mismo reportaje reproducido por dos medios.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0015,relacionado,alta,"Misma zona Ventanas, pero Fundición Codelco y termoeléctrica Ventanas II son instalaciones distintas.",GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0016,mismo_proceso,alta,Mismo conflicto por parques solares Llanos de La Higuera en Fuerteventura.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0018,mismo_proceso,alta,Mismo proyecto Producción de Sales Maricunga/Simco y comunidad Pai Ote.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0021,mismo_proceso,alta,Mismo episodio de contaminación de Valle de Camisa por Los Pelambres.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0022,mismo_proceso,alta,Misma fiscalización de etapas del cierre de Fundición Ventanas.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0024,mismo_proceso,alta,Mismo reportaje reproducido.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0025,mismo_proceso,alta,Misma noticia de firma/actualización del contrato de litio en Maricunga.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0027,mismo_proceso,alta,Mismo artículo reproducido.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0028,mismo_proceso,alta,Mismo hito de constitución de NovaAndino Litio.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0030,mismo_proceso,alta,Mismo proyecto de impulsión de agua Codelco Andina.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0031,mismo_proceso,alta,Mismas medidas SMA por impactos de Parque Eólico Talinay.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0033,no_relacionado,alta,Multa eléctrica a CGE y consulta indígena del Salar de Atacama son procesos distintos.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0038,mismo_proceso,alta,Misma sanción de la SMA a Minera Escondida por daño en Tilopozo.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0039,no_relacionado,alta,Proyecto Kuska y proyecto Dominga son procesos diferentes.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0040,mismo_proceso,alta,Misma impugnación vecinal del Parque Eólico Los Coihues.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0041,mismo_proceso,alta,Mismo conflicto y denuncia por tranque El Torito de mina El Soldado.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0042,mismo_proceso,alta,Mismo cierre de consulta indígena del Salar de Agua Amarga.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0044,mismo_proceso,alta,Mismo artículo sobre Parque Eólico Malleco.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0045,mismo_proceso,alta,Mismo artículo sobre victoria contra proyecto hidroeléctrico Neltume.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0046,mismo_proceso,alta,El cierre de Ventanas y el plan de 40 acciones aparecen integrados en el mismo hito gubernamental.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0047,mismo_proceso,alta,Mismo proyecto Rinconada Solar entre Maipú y Pudahuel.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0048,mismo_proceso,alta,"Misma conciliación por daño ambiental Tilopozo contra Escondida, Albemarle y Zaldívar.",GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0049,mismo_proceso,alta,Misma conciliación Litueche-Statkraft por tres proyectos eólicos.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0053,mismo_proceso,alta,Mismo episodio de movilización por derrame industrial en Mejillones.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0056,mismo_proceso,alta,Misma consulta indígena del Salar de Agua Amarga.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0057,mismo_proceso,alta,Misma condena a excentral Engie de Iquique.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True
+PAIR-0059,mismo_proceso,alta,Mismo cierre de consulta indígena y ratificación del acuerdo Codelco-SQM.,GPT-5.6 Thinking,independent_expert_ai_adjudication,True

@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "frozen_at": "2026-07-22",
+  "model": "FTD-Core v2-M1 experimental",
+  "status": "structural_experiment_complete_external_adjudication_pending",
+  "base_project_commit": "e01b6da5b4f319f33ca043b996c088469302109f",
+  "experimental_commit": "ccb5b906577a1a6247bdcff1e8461ecc96ee383d",
+  "experimental_branch": "codex/ftd-v2-m1-experimental",
+  "experimental_directory": "09_metodologia/faro_model_research/competition/gpt5.6sol_v2_m1_experimental",
+  "files_modified_or_created_in_experimental_code": [
+    ".gitignore",
+    "00_IMPLEMENTATION_PLAN_FTD_V2_M1_2026_07_22.md",
+    "pytest.ini",
+    "run_m0_m1.py",
+    "src/ftd_core_v2_m1/__init__.py",
+    "src/ftd_core_v2_m1/experiment.py",
+    "src/ftd_core_v2_m1/trajectories.py",
+    "tests/test_experiment.py",
+    "tests/test_m0_m1_trajectories.py"
+  ],
+  "experimental_code_hashes": {
+    "00_IMPLEMENTATION_PLAN_FTD_V2_M1_2026_07_22.md": "1622a82844f1cbe5c7fa540709c0a909d605af0d350fc9b7c3142e0940398da6",
+    "run_m0_m1.py": "8408f73753bf776b95f0a54c1e4ffdc0a23c0f9e6fe4c29383b409364544766f",
+    "src/ftd_core_v2_m1/trajectories.py": "23b7035017d6fc68a1062c6d295a0db307cdea09909b369d7984217da5734a20",
+    "src/ftd_core_v2_m1/experiment.py": "6e53acb312e1e87c3089a6a36774537c4135c993b4195a905c6abda61c20153d",
+    "tests/test_m0_m1_trajectories.py": "becb1c91705053a7b5ad58e9e778eb466aec3a840d48f7f772d75a243aeeaec0",
+    "tests/test_experiment.py": "89be54bc17611630d166fda3458308321355c16647a0da6cfe537adda8a86f91"
+  },
+  "frozen_phase2_predecessors": {
+    "08_PHASE2_CANONICAL_REPLICA_RESPONSE_2026_07_22.md": "6bb77c2dc78d854ec116c300fdf6eb05618aad8271306946f930fe4926b835f5",
+    "09_PHASE2_CANONICAL_REPLICA_LOCK.json": "9979d1ecb717f9f7d6e1dbe0268ffdfe597831bd67cc364f5be2e85502487c90",
+    "10_PHASE2_REPLICA_CLARIFICATIONS_2026_07_22.md": "ec2a32f796c866f049e6fe480c35cf917b2a1f5b55d6eb3e5de4963c0f5c6904",
+    "11_PHASE2_REPLICA_CLARIFICATIONS_LOCK.json": "de64964562f5c9e5d96399bd11dea4a19a8532c9cd7a0a692a19ab18674ce691"
+  },
+  "v1_integrity": {
+    "performance_lock_sha256": "b9af4a7b41c3393502db1e86fba0dc39ca6e10979bc37b45b83575c7507b54d7",
+    "src/ftd_core/trajectories.py": "9dc370b14bb56a685962414057c01a4bbb716ab1422b4f57d6c9bfddd1a14926",
+    "tests/test_trajectories.py": "344866953a6a2d57a4a04e5dcb3d0a71936be307148fbbbd8bd1b29ede7117e6",
+    "config/ftd_core_v1_selected.json": "cebd8c6c3546c2d705ba5f96bcb95e34f459f115e493566e85cd7a86de57c8de",
+    "outputs/selected/assignments.csv": "524f4a05b20f37cb42d942107434341b284c1f30c5b830bc65e417f473a0fef9",
+    "outputs/selected/metrics.json": "67051d2c4951dcaf6b9805b9ffae077191a05bc7f9d642484bfdacad6f7f7b91"
+  },
+  "parameters_v1_intact": {
+    "nearest_neighbors": 48,
+    "minimum_edge_score": 0.58,
+    "min_support": 5,
+    "min_margin": 0.02,
+    "max_gap_days": 1095,
+    "mechanism": "louvain",
+    "base_seed": 123
+  },
+  "tests_executed": [
+    {
+      "command": "python -m pytest tests -q",
+      "cwd": "gpt5.6sol",
+      "passed": 29,
+      "failed": 0,
+      "warnings": 1
+    },
+    {
+      "command": "python -m pytest -q",
+      "cwd": "gpt5.6sol_v2_m1_experimental",
+      "passed": 9,
+      "failed": 0,
+      "warnings": 2
+    }
+  ],
+  "execution_audit": {
+    "attempts": 3,
+    "final_attempt_exit_code": 0,
+    "first_attempt": "stopped_before_data_load_missing_local_src_path",
+    "second_attempt": "completed_calculation_then_stopped_before_manifest_due_to_invalid_relative_path",
+    "third_attempt": "complete",
+    "m0_reproduced_frozen_v1_assignments": true
+  },
+  "artifacts": {
+    "12_M0_M1_IMPLEMENTATION_NOTE.md": {
+      "bytes": 3879,
+      "sha256": "8a9cfd7daedfceb8fa5afd35774cc60e4f34ebc204932d168acad68e46a8d457"
+    },
+    "13_M0_M1_DOCUMENT_LEVEL_CHANGES.csv": {
+      "bytes": 755263,
+      "sha256": "1a792b571a3b88c12b0cdf4a386413b3b3f807fe05cb7b4e69246455d3241315"
+    },
+    "14_M0_M1_AGGREGATE_METRICS.json": {
+      "bytes": 380487,
+      "sha256": "12bffc72de3c556af80bb4a16b05ec27d557b762733765d22fce6b2470ae5f68"
+    },
+    "15_M0_M1_STABILITY_REPORT.md": {
+      "bytes": 3557,
+      "sha256": "a5c3c7a82e290663a59d6a548b3a77d3da7b8d9233716201227865d3563ea215"
+    },
+    "16_M0_M1_BLIND_REVIEW_SHEET.json": {
+      "bytes": 466336,
+      "sha256": "bf75c4bfefd028a946786880af97b7bafeec63e32d39842b3bc04dcb820b16dd"
+    },
+    "17_M0_M1_BLIND_KEY_DO_NOT_OPEN.json": {
+      "bytes": 5554,
+      "sha256": "177bb08a45ae82cd44d1ada68a549222cabca03064a69e60563d82efab650fea"
+    },
+    "18_M0_M1_MANIFEST.json": {
+      "bytes": 3197,
+      "sha256": "07d13ea2a62ba7e31c2e23a18b811822a282c65efbfafe8fa8a6aca4f5a86c0f"
+    }
+  },
+  "result": {
+    "provisional_structural_effect": "small_effect",
+    "assigned_m0": 2241,
+    "assigned_m1": 2256,
+    "coverage_change_percentage_points": 0.4008551576696884,
+    "changed_documents": 15,
+    "partition_sha256": "c56050e5604c845d6c6b196bc2563684c4e171010168e4cbc12dda53d5f10d02"
+  },
+  "v1_code_modified": false,
+  "v1_outputs_modified": false,
+  "parameters_v1_modified": false,
+  "communities_modified_between_m0_m1": false,
+  "adjudication_executed": false,
+  "empirical_winner_claimed": false
+}

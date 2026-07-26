@@ -1,0 +1,30 @@
+{
+  "contract": {
+    "rows": 3742,
+    "embedding_dimensions": 1024,
+    "unique_ids": 3742,
+    "family_rows": 3742
+  },
+  "files": {
+    "corpus": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\01_bases_de_datos\\03_refiltro_api_qwen_y_base_actual\\06_base_actual_fusionada_3742_incluidas.csv",
+      "bytes": 50263462,
+      "sha256": "1caf340dfd44622df0998d7e94090a84c534587d1440d7002325f8e519e7ca2f"
+    },
+    "embeddings": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\04_embeddings\\01_embeddings_canonicos\\active_corpus_embeddings_3742.npz",
+      "bytes": 10953978,
+      "sha256": "04ea88ee67b6aaa3c76ebf1f913d41e097c52c160491e025e721fca018d0a2a5"
+    },
+    "embedding_manifest": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\04_embeddings\\01_embeddings_canonicos\\active_corpus_embeddings_3742.manifest.json",
+      "bytes": 2159,
+      "sha256": "8cefba4f6d1bbd514d4a2c65d4bc9db5128d27d3375fa83d58336cf953cd22e5"
+    },
+    "families": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\promoted_family_assignments.csv",
+      "bytes": 233361,
+      "sha256": "713ab29d4a2a176c9daaa89a4a134b0b6ba05677192297fdd3321d64a0ca0b8e"
+    }
+  }
+}

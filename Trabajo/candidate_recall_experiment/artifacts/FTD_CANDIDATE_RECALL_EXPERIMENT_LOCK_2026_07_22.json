@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-07-22",
+  "manifest": {
+    "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\FTD_CANDIDATE_RECALL_MANIFEST_2026_07_22.json",
+    "bytes": 16434,
+    "sha256": "22c4c6893574fe156e4dfa1a040d885bc18452766e8a2f23eb31b4908db696b8"
+  },
+  "report": {
+    "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\FTD_CANDIDATE_RECALL_REPORT_2026_07_22.md",
+    "bytes": 3821,
+    "sha256": "1680e6901bff98fa39b0d42dcd26da7e44c49dbb0f15e7b4fdf7198287f5d8bb"
+  },
+  "results_csv": {
+    "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\K48_K96_K192_RECALL_RESULTS_2026_07_22.csv",
+    "bytes": 129201,
+    "sha256": "5a03f7af794ccfc275a2932c4b4f66f744586243e23c1114b34835b16c14b302"
+  },
+  "failure_funnel": {
+    "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\K48_K96_K192_FAILURE_FUNNEL_2026_07_22.json",
+    "bytes": 20861,
+    "sha256": "edc761c5e5aa4558ce8bff986cd295dbc9dcbf9ad48fcdfc30082c2d846e5a1f"
+  },
+  "reference_union": {
+    "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\K48_REFERENCE_UNION_RESULTS_2026_07_22.json",
+    "bytes": 58061,
+    "sha256": "ec18e76d12c267424726aa05e745575bd9f90818fddcb3ddeca762baf8215758"
+  },
+  "gold_lock": {
+    "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\CANDIDATE_RECALL_GOLD_LOCK_2026_07_22.json",
+    "bytes": 3448,
+    "sha256": "3d1ca448ea53d0dfa64c32ace612f8a2a1b1e64095c6beb3122248aeef7e0b9d"
+  },
+  "recommended_condition": "K48",
+  "v1_code_modified": false,
+  "m0_m1_artifacts_modified": false,
+  "original_artifacts_overwritten": false,
+  "empirical_superiority_claimed": false,
+  "production_version_claimed": false
+}

@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "frozen_at": "2026-07-22",
+  "model": "FTD-Core v1",
+  "published_commit": "8391b83",
+  "evidence_class": "independent_expert_ai_adjudication",
+  "human_validation": false,
+  "model_mutated": false,
+  "source_adjudication_sha256": "3a36097571e9b31ebbcc861f1c350946a798c5741eeae955018a6a27f0ed7fd5",
+  "sealed_key_sha256": "8c6dce40a129446ff775cbbd7a7e8877b2a2e4579e86c9d824491921122c3713",
+  "blind_sample_sha256": "3eae0f8180d081b5a9be7ece59f322a0bea7296e16201bc0562ba0d7e0db61b9",
+  "artifacts": {
+    "00_SOURCE_HASHES_BEFORE_PROCESSING.md": {
+      "bytes": 1066,
+      "sha256": "8d6245f9ed0aaf330676a83c92c04172571ca3074365b432e5f69e6dfd58ba47"
+    },
+    "01_integrated_adjudication.csv": {
+      "bytes": 33502,
+      "sha256": "a1547f2ae5e1313851c31f5526bbdd40268894b23ce43ace0a3ad3fd667d463e"
+    },
+    "02_counts_by_stratum.csv": {
+      "bytes": 110,
+      "sha256": "9c8520fe74a2b2ad9303a271447dc91370cd12bb815c6ac42a40b34e91c32a41"
+    },
+    "03_v1_performance_metrics.json": {
+      "bytes": 5932,
+      "sha256": "61a896f8015364fc0016153cebd1bf6e5d294efda442713431b4be73311af53e"
+    },
+    "04_FTD_CORE_V1_FINAL_PERFORMANCE_REPORT.md": {
+      "bytes": 6142,
+      "sha256": "fb18f2e7e90d5f18b91a31b9f148b597165c1cb5e40931cb049234566656b547"
+    },
+    "integrate_independent_ai_adjudication.py": {
+      "bytes": 8599,
+      "sha256": "3dc528a40ba5e7e765049ccd60877833bbbe42b1f42785ae1acc67711bf4ef50"
+    }
+  }
+}

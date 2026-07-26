@@ -1,0 +1,298 @@
+{
+  "schema_version": 1,
+  "experiment": "FTD candidate recall",
+  "date": "2026-07-22",
+  "input_audit": {
+    "contract": {
+      "rows": 3742,
+      "embedding_dimensions": 1024,
+      "unique_ids": 3742,
+      "family_rows": 3742
+    },
+    "files": {
+      "corpus": {
+        "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\01_bases_de_datos\\03_refiltro_api_qwen_y_base_actual\\06_base_actual_fusionada_3742_incluidas.csv",
+        "bytes": 50263462,
+        "sha256": "1caf340dfd44622df0998d7e94090a84c534587d1440d7002325f8e519e7ca2f"
+      },
+      "embeddings": {
+        "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\04_embeddings\\01_embeddings_canonicos\\active_corpus_embeddings_3742.npz",
+        "bytes": 10953978,
+        "sha256": "04ea88ee67b6aaa3c76ebf1f913d41e097c52c160491e025e721fca018d0a2a5"
+      },
+      "embedding_manifest": {
+        "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\04_embeddings\\01_embeddings_canonicos\\active_corpus_embeddings_3742.manifest.json",
+        "bytes": 2159,
+        "sha256": "8cefba4f6d1bbd514d4a2c65d4bc9db5128d27d3375fa83d58336cf953cd22e5"
+      },
+      "families": {
+        "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\promoted_family_assignments.csv",
+        "bytes": 233361,
+        "sha256": "713ab29d4a2a176c9daaa89a4a134b0b6ba05677192297fdd3321d64a0ca0b8e"
+      }
+    }
+  },
+  "frozen_parameters": {
+    "max_gap_days": 1095,
+    "strict_semantic": 0.84,
+    "moderate_semantic": 0.68,
+    "minimum_score": 0.57,
+    "minimum_edge_score": 0.58,
+    "weights": {
+      "semantic": 0.55,
+      "named": 0.15,
+      "place": 0.15,
+      "lexical": 0.1,
+      "time": 0.05
+    },
+    "channels": [
+      "named",
+      "places",
+      "lexical"
+    ],
+    "mechanism": "louvain",
+    "min_support": 5,
+    "min_margin": 0.02,
+    "seed": 123
+  },
+  "conditions": [
+    "K48",
+    "K96",
+    "K192",
+    "K48_REFERENCE_UNION"
+  ],
+  "source_artifacts": {
+    "v1/config/ftd_core_v1_selected.json": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\v1\\config\\ftd_core_v1_selected.json",
+      "bytes": 1091,
+      "sha256": "9c06dfabdc7263bb9e8a3c8e97c068f6a885d7dba8e7821ff10733c071073aca"
+    },
+    "v1/outputs/selected/links.csv": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\v1\\outputs\\selected\\links.csv",
+      "bytes": 5898075,
+      "sha256": "aa851f675d0c1a69e1f09b534989aeb1ebe7688db4a9cca331a5d54d348f49ab"
+    },
+    "v1/outputs/selected/assignments.csv": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\v1\\outputs\\selected\\assignments.csv",
+      "bytes": 283881,
+      "sha256": "524f4a05b20f37cb42d942107434341b284c1f30c5b830bc65e417f473a0fef9"
+    },
+    "v1/outputs/selected/signatures.csv": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\v1\\outputs\\selected\\signatures.csv",
+      "bytes": 6082497,
+      "sha256": "e1eb49dc11a6d20685e2139a28668c0fe634813c3e5c8bb108f58662f80247bc"
+    },
+    "v2_m1_experimental/artifacts/19_M0_M1_EXPERIMENT_LOCK.json": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\v2_m1_experimental\\artifacts\\19_M0_M1_EXPERIMENT_LOCK.json",
+      "bytes": 5159,
+      "sha256": "14118f01953697f6c0143a495456ed13bd41358202028c3e20d6077b095497b8"
+    }
+  },
+  "generated_artifacts": {
+    "CANDIDATE_RECALL_GOLD.json": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\CANDIDATE_RECALL_GOLD.json",
+      "bytes": 65956,
+      "sha256": "7cdf9d2060287e2c680306175497846e73bcb59cfea308157331dc271a66fa57"
+    },
+    "CANDIDATE_RECALL_GOLD_LOCK_2026_07_22.json": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\CANDIDATE_RECALL_GOLD_LOCK_2026_07_22.json",
+      "bytes": 3448,
+      "sha256": "3d1ca448ea53d0dfa64c32ace612f8a2a1b1e64095c6beb3122248aeef7e0b9d"
+    },
+    "M0_M1_EXTERNAL_VALIDATION_2026_07_22.json": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\M0_M1_EXTERNAL_VALIDATION_2026_07_22.json",
+      "bytes": 31141,
+      "sha256": "efb35ce2d8c2d9ae4800f0e0f3f5411f641b25a68ffd37a960f6018b1f78c7cf"
+    },
+    "M0_M1_EXTERNAL_VALIDATION_REPORT_2026_07_22.md": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\M0_M1_EXTERNAL_VALIDATION_REPORT_2026_07_22.md",
+      "bytes": 1505,
+      "sha256": "25d375101662a4a68c504d26ede991ddf61e94389c19a53bdae767095cd7a876"
+    },
+    "K48_K96_K192_RECALL_RESULTS_2026_07_22.csv": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\K48_K96_K192_RECALL_RESULTS_2026_07_22.csv",
+      "bytes": 129201,
+      "sha256": "5a03f7af794ccfc275a2932c4b4f66f744586243e23c1114b34835b16c14b302"
+    },
+    "K48_K96_K192_FAILURE_FUNNEL_2026_07_22.json": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\K48_K96_K192_FAILURE_FUNNEL_2026_07_22.json",
+      "bytes": 20861,
+      "sha256": "edc761c5e5aa4558ce8bff986cd295dbc9dcbf9ad48fcdfc30082c2d846e5a1f"
+    },
+    "K48_REFERENCE_UNION_RESULTS_2026_07_22.json": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\K48_REFERENCE_UNION_RESULTS_2026_07_22.json",
+      "bytes": 58061,
+      "sha256": "ec18e76d12c267424726aa05e745575bd9f90818fddcb3ddeca762baf8215758"
+    },
+    "FTD_CANDIDATE_RECALL_REPORT_2026_07_22.md": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\artifacts\\FTD_CANDIDATE_RECALL_REPORT_2026_07_22.md",
+      "bytes": 3821,
+      "sha256": "1680e6901bff98fa39b0d42dcd26da7e44c49dbb0f15e7b4fdf7198287f5d8bb"
+    }
+  },
+  "code_artifacts": {
+    "src/ftd_candidate_recall/__init__.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\src\\ftd_candidate_recall\\__init__.py",
+      "bytes": 68,
+      "sha256": "bf1c96bd0d7b4ab222d733f8a918f028e97ecb7cd7ef41c14a13b6967957a29c"
+    },
+    "src/ftd_candidate_recall/candidates.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\src\\ftd_candidate_recall\\candidates.py",
+      "bytes": 2351,
+      "sha256": "8950d5cd8f4acb28e6594dd08e2bd08f41a44facb6f0567ff419afe3cd73eb2d"
+    },
+    "src/ftd_candidate_recall/gold.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\src\\ftd_candidate_recall\\gold.py",
+      "bytes": 4443,
+      "sha256": "88cded0cb9988aaf14373c540fc88b4b3ec82b82b4a9116e3c76ea204bfae59e"
+    },
+    "src/ftd_candidate_recall/m0_m1.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\src\\ftd_candidate_recall\\m0_m1.py",
+      "bytes": 3891,
+      "sha256": "5a88202674bb5586c513fbfa938b3bd15faa4955a1e4101353b892044eda7e07"
+    },
+    "src/ftd_candidate_recall/metrics.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\src\\ftd_candidate_recall\\metrics.py",
+      "bytes": 780,
+      "sha256": "f097f488a07bfacb1f5bed5578c290801c37e1825841384ba55e1f097831dbbe"
+    },
+    "src/ftd_candidate_recall/referents.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\src\\ftd_candidate_recall\\referents.py",
+      "bytes": 3355,
+      "sha256": "5d7fe497416296fea13ad08faf722cc64b0818aeace5dfcd51da5eee52ec78a4"
+    },
+    "src/ftd_candidate_recall/runner.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\src\\ftd_candidate_recall\\runner.py",
+      "bytes": 15519,
+      "sha256": "4b299469ea10072cd94daf49d4504c35d3e35bd971593b3263783faabdcb776f"
+    },
+    "scripts/build_candidate_recall_gold.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\scripts\\build_candidate_recall_gold.py",
+      "bytes": 6738,
+      "sha256": "e63cad1c71ca41cbd8282feff96d2061ab0bd9eddc27c12ac29a42373b06f030"
+    },
+    "scripts/integrate_m0_m1_validation.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\scripts\\integrate_m0_m1_validation.py",
+      "bytes": 8582,
+      "sha256": "01da6c82638f2963f43fe35aed31181cbcc615990fcd0b5f0851772a274514e0"
+    },
+    "scripts/run_candidate_recall_experiment.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\scripts\\run_candidate_recall_experiment.py",
+      "bytes": 23538,
+      "sha256": "f01c60bdf56e9ea3bc4c1c8003f1b1a2505416e44b6b583a3322d7e7df9c6f17"
+    },
+    "tests/conftest.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\tests\\conftest.py",
+      "bytes": 306,
+      "sha256": "34d2bae886259b4cb9c22a6bcae5fea275df4f8324cac8e3305753dd26ddaa4d"
+    },
+    "tests/test_artifacts.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\tests\\test_artifacts.py",
+      "bytes": 3717,
+      "sha256": "5771e426a8b1b7b16222dfc0dbb7ab75d67db1659e7f982d73194bfe91f2eed3"
+    },
+    "tests/test_experiment.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\tests\\test_experiment.py",
+      "bytes": 4314,
+      "sha256": "07c809cdf8c0de1a3383ad4405b8039996098511e8dd4a9127f8b40beff61a74"
+    },
+    "tests/test_gold.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\tests\\test_gold.py",
+      "bytes": 3797,
+      "sha256": "359e7b64d5375ce9dd656e8715bafc428395ac15480d103130811c7948c84f8f"
+    },
+    "tests/test_m0_m1.py": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\tests\\test_m0_m1.py",
+      "bytes": 1965,
+      "sha256": "efbdb9f46ff77a345c11512c59477a5255e5d4163b4171d5b94b0b9e3500014b"
+    },
+    "config/ftd_pair_adjudications.json": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\config\\ftd_pair_adjudications.json",
+      "bytes": 2500,
+      "sha256": "de344b27d7bb268ebda2de995a3a3afd91d5bd54e9f221695388d2acdebed8fe"
+    },
+    "config/requirements.txt": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\config\\requirements.txt",
+      "bytes": 76,
+      "sha256": "7fe83cf3ab5287c7c1e0ed42661841e18018fb97dcead7f0b69091269c905981"
+    }
+  },
+  "baseline_reproduction": {
+    "links_reproduced": true,
+    "assignments_reproduced": true,
+    "frozen_links": 48077,
+    "frozen_assignments": 3742,
+    "frozen_links_sha256": "aa851f675d0c1a69e1f09b534989aeb1ebe7688db4a9cca331a5d54d348f49ab",
+    "frozen_assignments_sha256": "524f4a05b20f37cb42d942107434341b284c1f30c5b830bc65e417f473a0fef9"
+  },
+  "decision": {
+    "recommended_condition": "K48",
+    "rationale": "No alternative passed all pre-specified recall, contamination, cost, purity, stability, and traceability guardrails.",
+    "candidate_assessments": [
+      {
+        "condition": "K96",
+        "strict_candidate_recall_gain": 0.09523809523809523,
+        "macro_candidate_recall_gain": 0.09523809523809523,
+        "hard_negative_retained_growth": 0.0,
+        "family_purity_loss": 0.03778577818660922,
+        "runtime_multiple": 1.685785140993036,
+        "minimum_seed_partition_ari": 0.899976606463269,
+        "guardrails": {
+          "strict_candidate_recall_gain_at_least_5pp": true,
+          "hard_negative_retained_growth_at_most_5pp": true,
+          "family_purity_loss_at_most_5pp": true,
+          "runtime_at_most_4x": true,
+          "minimum_seed_partition_ari_at_least_0_90": false,
+          "added_any_positive_precision_at_least_0_70": true
+        },
+        "passes_all_guardrails": false
+      },
+      {
+        "condition": "K192",
+        "strict_candidate_recall_gain": 0.20634920634920628,
+        "macro_candidate_recall_gain": 0.2857142857142857,
+        "hard_negative_retained_growth": 0.0,
+        "family_purity_loss": 0.09627937035498313,
+        "runtime_multiple": 3.3138432374987254,
+        "minimum_seed_partition_ari": 0.805695755270407,
+        "guardrails": {
+          "strict_candidate_recall_gain_at_least_5pp": true,
+          "hard_negative_retained_growth_at_most_5pp": true,
+          "family_purity_loss_at_most_5pp": false,
+          "runtime_at_most_4x": true,
+          "minimum_seed_partition_ari_at_least_0_90": false,
+          "added_any_positive_precision_at_least_0_70": false
+        },
+        "passes_all_guardrails": false
+      },
+      {
+        "condition": "K48_REFERENCE_UNION",
+        "strict_candidate_recall_gain": 0.09523809523809523,
+        "macro_candidate_recall_gain": 0.0,
+        "hard_negative_retained_growth": 0.0,
+        "family_purity_loss": 0.007845430703603329,
+        "runtime_multiple": 1.1434221366607036,
+        "minimum_seed_partition_ari": 0.864574151089107,
+        "guardrails": {
+          "strict_candidate_recall_gain_at_least_5pp": true,
+          "hard_negative_retained_growth_at_most_5pp": true,
+          "family_purity_loss_at_most_5pp": true,
+          "runtime_at_most_4x": true,
+          "minimum_seed_partition_ari_at_least_0_90": false,
+          "added_any_positive_precision_at_least_0_70": true
+        },
+        "passes_all_guardrails": false
+      }
+    ],
+    "m1_margin_configuration_promoted": false,
+    "experimental_version_created": false,
+    "production_version_claimed": false
+  },
+  "claims": {
+    "human_gold": false,
+    "global_ftd_precision": false,
+    "superiority_over_hebra": false,
+    "production_version": false,
+    "m1_promoted": false
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-07-26T01:47:10.4354862Z",
+  "repositories": [
+    {
+      "name": "gpt5.6sol_github_public",
+      "source_path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public",
+      "head": "4b92cc548acebf55697e60686d4023b56af37712",
+      "branch": "codex/ftd-candidate-recall",
+      "remotes": [
+        "origin\thttps://github.com/Linkhero10/gpt5.6sol-ftd-core.git (fetch)",
+        "origin\thttps://github.com/Linkhero10/gpt5.6sol-ftd-core.git (push)"
+      ],
+      "bundle_path": "Fuentes/repositorios_historicos/gpt5.6sol_github_public_all_refs.bundle",
+      "bundle_sha256": "3ff8e505550153854f454b880bdedd3a4cd4e8c4098de1b73df5565f7f3635fe"
+    },
+    {
+      "name": "gpt5.6sol_v2_m1_experimental",
+      "source_path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_v2_m1_experimental",
+      "head": "ccb5b906577a1a6247bdcff1e8461ecc96ee383d",
+      "branch": "codex/ftd-v2-m1-experimental",
+      "remotes": [],
+      "bundle_path": "Fuentes/repositorios_historicos/gpt5.6sol_v2_m1_experimental_all_refs.bundle",
+      "bundle_sha256": "9c0415877f070c1c910cd7a80f85eaf09f8861313dac38ddf2dbb0d8e5179a40"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-07-23",
+  "package": "FTD-Core / HEBRA common benchmark evaluator",
+  "package_status": "awaiting_hebra_v3_blind_gold",
+  "manifest": {
+    "path": "common_benchmark/COMMON_BENCHMARK_CODE_MANIFEST_2026_07_23.json",
+    "bytes": 4550,
+    "sha256": "7f074a5008bb5678779a304acaf6f948873df46e88232514d86349160159a987"
+  },
+  "activation": {
+    "activation_status": "awaiting_hebra_v3_blind_gold",
+    "expected_gold_sha256": null,
+    "expected_pair_count": 52,
+    "required_gold_stage": "final_consensus_after_gpt_claude_disagreement_resolution",
+    "required_adjudicators": [
+      "GPT-5.6",
+      "Claude Sonnet 5"
+    ],
+    "disagreement_resolution_required": true
+  },
+  "mapping": {
+    "ftd_unit": "trajectory_id",
+    "hebra_verified_source_column": "subhilo_primario",
+    "hebra_internal_unit": "subhilo_id",
+    "containment": "trajectory_id_to_macrohilo_id",
+    "silent_column_inference": false
+  },
+  "method_guards": {
+    "single_shared_gold": true,
+    "pairwise_transitive_closure_used": false,
+    "bcubed_requires_exhaustive_gold_process_id": true,
+    "real_artifact_default_paths": false,
+    "related_converted_to_identity": false
+  },
+  "frozen_state": {
+    "recommended_k": 48,
+    "benchmark_executed": false,
+    "ftd_modified": false,
+    "hebra_modified": false,
+    "published_crosswalk_modified": false,
+    "real_metrics_generated": false,
+    "empirical_winner_claimed": false
+  },
+  "frozen_hashes": {
+    "ftd_k48_config": "9c06dfabdc7263bb9e8a3c8e97c068f6a885d7dba8e7821ff10733c071073aca",
+    "ftd_trajectory_code": "4cd8bc966d9a21c6cf149582b5c8073aae07b692c41505977c845ce42639ca0b",
+    "crosswalk": "2a56004e50c427c151d7540daa9a93b7ebd9d3e6b3f332f962dc4b3b5ce6ccf6",
+    "crosswalk_lock": "84d1bbc562172b21b34c2fd4cfc08e7a3a3baff6645373d97b39a0a3f8ea5caa"
+  },
+  "verification": {
+    "synthetic_tests_passed": 25,
+    "frozen_regression_tests_passed": 52
+  }
+}

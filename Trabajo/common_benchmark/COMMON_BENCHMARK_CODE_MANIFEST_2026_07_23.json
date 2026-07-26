@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "generated_on": "2026-07-23",
+  "package_status": "awaiting_hebra_v3_blind_gold",
+  "benchmark_executed": false,
+  "expected_gold_sha256": null,
+  "expected_pair_count": 52,
+  "recommended_k": 48,
+  "package_files": {
+    "config/common_benchmark_contract.json": {
+      "bytes": 568,
+      "sha256": "de632cf2bb992240cffd87b0deff7f7b62cd8d0c43d6c4cd29bbf4e5d763726f"
+    },
+    "design/COMMON_BENCHMARK_EVALUATOR_DESIGN_2026_07_23.md": {
+      "bytes": 9853,
+      "sha256": "17fd5e093b37cc6da83d2baae69554a8bf87c2d16253ad2240f176e32284d9ed"
+    },
+    "design/COMMON_BENCHMARK_IMPLEMENTATION_PLAN_2026_07_23.md": {
+      "bytes": 5233,
+      "sha256": "a6e1592f623dec63529546f5b317a8889113066cee308cf59a95071a95501c5d"
+    },
+    "pytest.ini": {
+      "bytes": 66,
+      "sha256": "e0e76b5c1594195370b29d46d4415e9f04d239fd3e34c9aed198298008736055"
+    },
+    "README.md": {
+      "bytes": 3306,
+      "sha256": "07bc8695f4d09edf1ac4bb024770070cda5d06d421981a85291bc53c69291803"
+    },
+    "scripts/run_common_benchmark.py": {
+      "bytes": 1203,
+      "sha256": "daf55a8fccdb197e673077e3b5461bda07cbf20b88c7ef2fff7817e024340852"
+    },
+    "src/ftd_hebra_benchmark/__init__.py": {
+      "bytes": 77,
+      "sha256": "ffe9d254e795ba7bea070219cda431253754e85fc2328398a6610fb655442f3d"
+    },
+    "src/ftd_hebra_benchmark/bcubed.py": {
+      "bytes": 3366,
+      "sha256": "7dd85531c3452c1d1e8f5c4b405711e3ec9b9790f5c6533b18da5347a1db433d"
+    },
+    "src/ftd_hebra_benchmark/containment.py": {
+      "bytes": 2538,
+      "sha256": "1e9721a440a0bf5243e8d8485e2f85e620cff913a6c3af907cf8ef815b65c07f"
+    },
+    "src/ftd_hebra_benchmark/contracts.py": {
+      "bytes": 9191,
+      "sha256": "f3775397f13e8dce5d8939d0d2023db1d9606dd6de12509f3747814bf9df272e"
+    },
+    "src/ftd_hebra_benchmark/diagnostics.py": {
+      "bytes": 4525,
+      "sha256": "8ad42756028d9be7cbd54b242dde31fd59092ae7a2e7215a02edcf3b8f3d607c"
+    },
+    "src/ftd_hebra_benchmark/pairwise.py": {
+      "bytes": 4966,
+      "sha256": "fc0a60f17b9efe71c4c68b2eb2c11ac995360f1f2b7e93efb5ac7e413ef72b37"
+    },
+    "src/ftd_hebra_benchmark/runner.py": {
+      "bytes": 7722,
+      "sha256": "11b446f702013fde46f299a3bd0994f49c05ad3ae601489e179b59df4230e54b"
+    },
+    "tests/conftest.py": {
+      "bytes": 154,
+      "sha256": "00405b2e895277c9f16435bcd4ba704290028656e6ed1c7fbddf9d151bc47034"
+    },
+    "tests/test_bcubed.py": {
+      "bytes": 2251,
+      "sha256": "1ec980a35dcccb0c9bffa878f19e242b0d2b7809d63ab54d289f182555496624"
+    },
+    "tests/test_containment.py": {
+      "bytes": 1266,
+      "sha256": "4e9fb72799eaa2cef8075e4a3fea1e6f8eac921e84da95df59937d8a398b26f2"
+    },
+    "tests/test_contracts.py": {
+      "bytes": 5437,
+      "sha256": "a5a7a9d8342dac5cca32b974f8e619b7286593ef5c6082fca928b115a70b1b82"
+    },
+    "tests/test_diagnostics.py": {
+      "bytes": 3798,
+      "sha256": "c41e285e845a7c254dd7c4b2b47b0407d23363d2e8ce2ea26fa21ced373f6664"
+    },
+    "tests/test_pairwise.py": {
+      "bytes": 3026,
+      "sha256": "5dc475aaa6001f4eff556050b62d0bb0cc5d2cf2c46eb9a6f6372436f5633fb5"
+    },
+    "tests/test_runner_guard.py": {
+      "bytes": 7417,
+      "sha256": "3929a2b848c296218f99c0e816a9d8d965f314dbacb8eed7450319c9011910ab"
+    }
+  },
+  "frozen_evidence": {
+    "ftd_k48_config": {
+      "path": "../v1/config/ftd_core_v1_selected.json",
+      "sha256": "9c06dfabdc7263bb9e8a3c8e97c068f6a885d7dba8e7821ff10733c071073aca"
+    },
+    "ftd_trajectory_code": {
+      "path": "../v1/src/ftd_core/trajectories.py",
+      "sha256": "4cd8bc966d9a21c6cf149582b5c8073aae07b692c41505977c845ce42639ca0b"
+    },
+    "published_crosswalk": {
+      "path": "FTD_HEBRA_UNIT_CROSSWALK_2026_07_23.md",
+      "sha256": "2a56004e50c427c151d7540daa9a93b7ebd9d3e6b3f332f962dc4b3b5ce6ccf6"
+    },
+    "published_crosswalk_lock": {
+      "path": "FTD_HEBRA_UNIT_CROSSWALK_LOCK_2026_07_23.json",
+      "sha256": "84d1bbc562172b21b34c2fd4cfc08e7a3a3baff6645373d97b39a0a3f8ea5caa"
+    }
+  },
+  "verified_contract": {
+    "single_shared_gold": true,
+    "gold_stage": "final_consensus_after_gpt_claude_disagreement_resolution",
+    "hebra_source_column": "subhilo_primario",
+    "internal_hebra_column": "subhilo_id",
+    "silent_column_inference": false,
+    "pairwise_transitive_closure_used": false,
+    "bcubed_requires_exhaustive_gold_process_id": true,
+    "real_artifact_default_paths": false,
+    "benchmark_outputs_present": false
+  },
+  "verification": {
+    "synthetic_tests_passed": 25,
+    "frozen_regression_tests_passed": 52
+  }
+}

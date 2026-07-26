@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-07-22",
+  "unlabeled_pair_universe": {
+    "path": "CANDIDATE_RECALL_PAIR_UNIVERSE_PRELABEL_2026_07_22.json",
+    "pairs": 159,
+    "sha256": "0b4123254a8d38d7e5308037c71eff7a3bf587f58457afd4cbae3918bc4cd67f",
+    "raw_pairs_before_id_deduplication": 164,
+    "raw_sha256_before_id_deduplication": "03739df0483a0400930a8afd0ba86a446684c431a4a1c62fc370f264b0633df4",
+    "duplicate_aliases": {
+      "H012": [
+        "H033"
+      ],
+      "H013": [
+        "H046"
+      ],
+      "H043": [
+        "H059"
+      ],
+      "H074": [
+        "H075"
+      ],
+      "H016": [
+        "H082"
+      ]
+    }
+  },
+  "candidate_recall_gold": {
+    "path": "CANDIDATE_RECALL_GOLD.json",
+    "pairs": 159,
+    "sha256": "7cdf9d2060287e2c680306175497846e73bcb59cfea308157331dc271a66fa57"
+  },
+  "source_artifacts": {
+    "hebra_blind_sheet": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\PAQUETE_VALIDACION_MULTI_IA_COMPLETO_2026_07_22\\H0000_08_BLIND_REVIEW_SHEET.json",
+      "bytes": 971709,
+      "sha256": "8b33e4a7a84b1ffa79df23d28a321bff001215ee7b1365b2c79ba201e2254ba9"
+    },
+    "ftd_blind_sheet": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\PAQUETE_VALIDACION_MULTI_IA_COMPLETO_2026_07_22\\16_M0_M1_BLIND_REVIEW_SHEET.json",
+      "bytes": 466336,
+      "sha256": "bf75c4bfefd028a946786880af97b7bafeec63e32d39842b3bc04dcb820b16dd"
+    },
+    "hebra_gpt": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\PAQUETE_VALIDACION_MULTI_IA_COMPLETO_2026_07_22\\RESPUESTA_HEBRA_GPT_5_6_2026_07_22.json",
+      "bytes": 44276,
+      "sha256": "d3ac5b5253c0d23d0cf63b8afd6b059a2c3d4ac87ad29852fd6d2b807a994d2f"
+    },
+    "hebra_claude": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\PAQUETE_VALIDACION_MULTI_IA_COMPLETO_2026_07_22\\RESPUESTA_HEBRA_CLAUDE_SONNET_5_2026_07_22.json",
+      "bytes": 58986,
+      "sha256": "03f50e88e2346068fa39f4fdf1af4d6c5216725691ce8e8e11909cc52e32e277"
+    },
+    "ftd_pair_labels": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\candidate_recall_experiment\\config\\ftd_pair_adjudications.json",
+      "bytes": 2500,
+      "sha256": "de344b27d7bb268ebda2de995a3a3afd91d5bd54e9f221695388d2acdebed8fe"
+    },
+    "ftd_sealed_key_historical_not_used_for_selection": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_v1_postcompetition\\17_M0_M1_BLIND_KEY_DO_NOT_OPEN.json",
+      "bytes": 5554,
+      "sha256": "177bb08a45ae82cd44d1ada68a549222cabca03064a69e60563d82efab650fea"
+    }
+  },
+  "selection_contract": {
+    "rankings_executed_before_universe_lock": false,
+    "ftd_knn_rankings_used_for_pair_selection": false,
+    "all_blind_pairs_included_without_label_filtering": true,
+    "duplicate_document_pairs_collapsed_before_label_merge": true,
+    "hebra_disagreements_forced_to_consensus": false,
+    "m0_m1_cases_used_exclusively": false,
+    "human_gold_claimed": false
+  },
+  "v1_code_modified": false,
+  "m0_m1_artifacts_modified": false
+}

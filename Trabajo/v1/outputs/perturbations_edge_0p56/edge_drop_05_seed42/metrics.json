@@ -1,0 +1,18 @@
+{
+  "documents": 3742,
+  "assigned": 2537,
+  "abstained": 1205,
+  "coverage": 0.6779796900053447,
+  "trajectories": 48,
+  "evaluated_documents": 2537,
+  "cohesion": 0.8867322206497192,
+  "margin": 0.039172157645225525,
+  "reference_evaluated": 2537,
+  "reference_weighted_purity": 0.6909735908553409,
+  "reference_ari": 0.5221484627833916,
+  "reference_nmi": 0.665910304715489,
+  "run": "edge_drop_05_seed42",
+  "partition_seed": 42,
+  "edge_drop_fraction": 0.05,
+  "retained_links": 45673
+}

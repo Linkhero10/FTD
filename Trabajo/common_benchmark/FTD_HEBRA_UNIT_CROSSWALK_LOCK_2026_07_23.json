@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "locked_on": "2026-07-23",
+  "source_specification": {
+    "path": "../fable5/hebra_v2_experimental/out_of_sample_benchmark/FTD_HEBRA_COMMON_BENCHMARK_SPEC.md",
+    "sha256": "f2ebf9d56d972ab2696895bb80109898d9421756f84aa024570514a3f81f9932"
+  },
+  "crosswalk_report": {
+    "path": "common_benchmark/FTD_HEBRA_UNIT_CROSSWALK_2026_07_23.md",
+    "bytes": 9199,
+    "sha256": "2a56004e50c427c151d7540daa9a93b7ebd9d3e6b3f332f962dc4b3b5ce6ccf6"
+  },
+  "frozen_ftd_sources": {
+    "config": {
+      "path": "v1/config/ftd_core_v1_selected.json",
+      "sha256": "9c06dfabdc7263bb9e8a3c8e97c068f6a885d7dba8e7821ff10733c071073aca"
+    },
+    "trajectory_implementation": {
+      "path": "v1/src/ftd_core/trajectories.py",
+      "sha256": "4cd8bc966d9a21c6cf149582b5c8073aae07b692c41505977c845ce42639ca0b"
+    }
+  },
+  "hebra_hierarchy_sources": {
+    "hierarchy_implementation": {
+      "path": "../fable5/hebra_v2_experimental/src/build_hierarchy.py",
+      "sha256": "2fcc14e0576d66ec939b431c219460935ae544f8b7d2a74ffcff3319dd1c723f"
+    },
+    "subthread_dictionary": {
+      "path": "../fable5/hebra_v2_experimental/src/subthread_dictionary.py",
+      "sha256": "5154dc06fc7c61259c1340f547e7ddbc2a3624d5280c747a3535563895f65737"
+    }
+  },
+  "primary_correspondence": {
+    "ftd_unit": "trajectory_id",
+    "hebra_unit": "subhilo_id",
+    "target": "specific_process_identity"
+  },
+  "secondary_correspondence": {
+    "relation": "trajectory_and_subhilo_containment_within_macrohilo",
+    "ftd_macrohilo_equivalent": null
+  },
+  "recommended_k": 48,
+  "benchmark_executed": false,
+  "ftd_code_modified": false,
+  "ftd_parameters_modified": false,
+  "ftd_outputs_modified": false,
+  "source_specification_modified": false,
+  "empirical_winner_claimed": false
+}

@@ -1,0 +1,548 @@
+{
+  "generated_utc": "2026-07-22T15:38:35.143381+00:00",
+  "reviewer": "GPT-5.6 Thinking",
+  "status": "expert_ai_not_human_validation",
+  "n_items": 60,
+  "items": [
+    {
+      "review_item_id": "PAIR-0001",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Mismo campo Codelco-SQM/Salar, pero una noticia trata bloqueo operacional y la otra defensa institucional del acuerdo.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0002",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Duplicado sustantivo del mismo evento y texto.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0003",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma zona de sacrificio, pero cierre de termoeléctricas AES y cierre de Fundición Ventanas son instalaciones/procesos distintos.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0004",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo parque eólico y continuidad entre recomendación, aprobación e impugnación.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0005",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma crisis territorial Quintero-Puchuncaví, pero no el mismo episodio o procedimiento concreto.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0006",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo proyecto hídrico de Codelco Andina y mismo hito de ingreso al SEIA.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0007",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma controversia por trazado Kimal-Lo Aguirre en Illapel.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0008",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma demanda ambiental Peine contra Minera Escondida por Tilopozo.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0009",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma controversia jurídico-indígena CORFO/SQM y Convenio 169 en Salar de Atacama.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0010",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "El plan de 40 acciones se presenta como parte directa del cierre de Fundición Ventanas.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0011",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo despacho legislativo del cierre de Fundición Ventanas.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0012",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Duplicado del mismo episodio de intoxicación y clausura de La Greda.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0013",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma formulación de cargos a Central Río Picoiquén/Hidroangol.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0014",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo reportaje reproducido por dos medios.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0015",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma zona Ventanas, pero Fundición Codelco y termoeléctrica Ventanas II son instalaciones distintas.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0016",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo conflicto por parques solares Llanos de La Higuera en Fuerteventura.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0017",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma problemática territorial de zona de sacrificio, sin identidad de episodio o procedimiento.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0018",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo proyecto Producción de Sales Maricunga/Simco y comunidad Pai Ote.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0019",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Ambos son fallas en infraestructura eólica de la zona, pero no hay evidencia suficiente de la misma instalación ni evento.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0020",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Mismo campo de disputa del Salar de Atacama, pero arbitraje CORFO-Albemarle y bloqueo comunitario de SQM son subprocesos distintos.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0021",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo episodio de contaminación de Valle de Camisa por Los Pelambres.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0022",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma fiscalización de etapas del cierre de Fundición Ventanas.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0023",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma judicialización de episodios de contaminación en Quintero-Puchuncaví, pero recursos y episodios distintos.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0024",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo reportaje reproducido.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0025",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma noticia de firma/actualización del contrato de litio en Maricunga.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0026",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma crisis recurrente de contaminación Quintero-Puchuncaví, pero episodios en años distintos.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0027",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo artículo reproducido.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0028",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo hito de constitución de NovaAndino Litio.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0029",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma crisis territorial y cierre de Ventanas, pero fallo general de contaminación y declaración de cierre son subprocesos distintos.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0030",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo proyecto de impulsión de agua Codelco Andina.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0031",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismas medidas SMA por impactos de Parque Eólico Talinay.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0032",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma gestión regulatoria de contaminación en la bahía, pero episodios y empresas cubiertas difieren.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0033",
+      "expert_ai_verdict": "no_relacionado",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Multa eléctrica a CGE y consulta indígena del Salar de Atacama son procesos distintos.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0034",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Mismo problema agua-litio y pueblos Lickanantay, pero reportaje general y crítica a consultas indígenas no son un mismo procedimiento.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0035",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "El cierre de Ventanas integra la problemática general investigada, pero la comisión aborda un proceso territorial más amplio.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0036",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Cierre de Ventanas y estudio de metales pesados pertenecen al mismo campo territorial, no al mismo evento/procedimiento.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0037",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Mismo acuerdo Codelco-SQM, pero crítica comunitaria y meta hídrica empresarial son dimensiones distintas.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0038",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma sanción de la SMA a Minera Escondida por daño en Tilopozo.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0039",
+      "expert_ai_verdict": "no_relacionado",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Proyecto Kuska y proyecto Dominga son procesos diferentes.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0040",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma impugnación vecinal del Parque Eólico Los Coihues.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0041",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo conflicto y denuncia por tranque El Torito de mina El Soldado.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0042",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo cierre de consulta indígena del Salar de Agua Amarga.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0043",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma cadena de contaminación y sanciones ENAP en Quintero-Puchuncaví, pero no el mismo episodio exacto.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0044",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo artículo sobre Parque Eólico Malleco.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0045",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo artículo sobre victoria contra proyecto hidroeléctrico Neltume.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0046",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "El cierre de Ventanas y el plan de 40 acciones aparecen integrados en el mismo hito gubernamental.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0047",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo proyecto Rinconada Solar entre Maipú y Pudahuel.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0048",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma conciliación por daño ambiental Tilopozo contra Escondida, Albemarle y Zaldívar.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0049",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma conciliación Litueche-Statkraft por tres proyectos eólicos.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0050",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma crisis de Quintero, pero episodio ENAP 2018 y eventual cierre de Fundición Ventanas 2019 son procesos específicos distintos.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0051",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma movilización ambiental de la bahía, pero actores, episodios y demandas inmediatas difieren.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0052",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma gobernanza atmosférica regional, pero suspensión de Codelco Ventanas y flanco ENAP Concón son procesos empresariales distintos.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0053",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo episodio de movilización por derrame industrial en Mejillones.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0054",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Misma crisis territorial, pero sanción a ENAP y cierre de Fundición Ventanas son subprocesos distintos.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0055",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "Mismo problema hídrico en Salar de Atacama, pero disputa por acceso a estudio y plan Salar Futuro no son el mismo procedimiento.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0056",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma consulta indígena del Salar de Agua Amarga.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0057",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Misma condena a excentral Engie de Iquique.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0058",
+      "expert_ai_verdict": "relacionado",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "La noticia posterior evalúa la Estrategia Nacional del Litio, pero no corresponde al mismo hito de presentación de 2023.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0059",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "alta",
+      "expert_ai_notes": "Mismo cierre de consulta indígena y ratificación del acuerdo Codelco-SQM.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    },
+    {
+      "review_item_id": "PAIR-0060",
+      "expert_ai_verdict": "mismo_proceso",
+      "expert_ai_confidence": "media",
+      "expert_ai_notes": "El bloqueo de SQM se vincula directamente al conflicto suscitado por el acuerdo Codelco-SQM descrito en la cronología.",
+      "reviewer": "GPT-5.6 Thinking",
+      "evidence_layer": "independent_expert_ai_adjudication",
+      "blind_at_decision": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "activation_status": "awaiting_hebra_v3_blind_gold",
+  "expected_gold_sha256": null,
+  "expected_pair_count": 52,
+  "gold_provenance": {
+    "required_status": "final_consensus",
+    "required_adjudicators": [
+      "GPT-5.6",
+      "Claude Sonnet 5"
+    ],
+    "require_disagreements_resolved": true
+  },
+  "hebra_subhilo_source_column": "subhilo_primario",
+  "benchmark_executed": false,
+  "recommended_k": 48,
+  "ftd_unit": "trajectory_id",
+  "hebra_strict_unit": "subhilo_id",
+  "containment_relation": "trajectory_id_to_macrohilo_id"
+}

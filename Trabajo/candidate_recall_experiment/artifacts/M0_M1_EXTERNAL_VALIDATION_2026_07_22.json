@@ -1,0 +1,952 @@
+{
+  "schema_version": 1,
+  "experiment": "FTD-Core M0/M1 external validation",
+  "date": "2026-07-22",
+  "scope": "Only the 15 documents whose decision changed from M0 abstention to M1 assignment.",
+  "not_global_precision": true,
+  "valid_adjudicators": [
+    "GPT-5.6 Thinking",
+    "Claude Sonnet 5"
+  ],
+  "adjudicator_agreement": {
+    "cases": 15,
+    "agreements": 15,
+    "agreement": 1.0,
+    "cohen_kappa": 1.0
+  },
+  "invalid_historical_adjudicator": {
+    "model": "Gemini",
+    "valid_for_metrics": false,
+    "reason": "Case-to-justification misalignment identified before integration.",
+    "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\PAQUETE_VALIDACION_MULTI_IA_COMPLETO_2026_07_22\\RESPUESTA_FTD_GEMINI_2026_07_22.json",
+    "bytes": 6725,
+    "sha256": "5e4a58fb427a05257cb70bf864e465afc78bbfb3018517742e4abcc77bae4288"
+  },
+  "summary": {
+    "changed_documents": 15,
+    "correct_assignments": 3,
+    "errors_introduced": 12,
+    "incremental_precision": 0.2,
+    "incremental_precision_wilson_95": [
+      0.07047549346981563,
+      0.45185448715169363
+    ],
+    "coverage_gained_documents": 15,
+    "net_correct_decision_change": -9,
+    "coverage_m0": 0.5988776055585249,
+    "coverage_m1": 0.6028861571352218,
+    "coverage_gain_percentage_points": 0.4008551576696884,
+    "corpus_documents": 3742,
+    "partition_identical_bitwise": true,
+    "margin_median_m0_all_documents": 0.09231252602061485,
+    "margin_median_m1_all_documents": 0.6074259101535244,
+    "margin_mean_m0_all_documents": 0.05531087250248463,
+    "margin_mean_m1_all_documents": 0.41887417829740087
+  },
+  "interpretation": {
+    "formal_inconsistency_corrected": true,
+    "margin_scale_changed_radically": true,
+    "m1_validated_for_production": false,
+    "m1_promoted": false,
+    "m0_and_m1_preserved_as_historical_artifacts": true,
+    "permitted_claim": "M1 corrects the formal link-universe inconsistency but its 15 incremental assignments have 20% provisional precision."
+  },
+  "stratified_results": {
+    "community": [
+      {
+        "stratum": "T0001",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "T0009",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "T0017",
+        "documents": 2,
+        "correct": 0,
+        "incorrect": 2,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.6576197724933469
+        ]
+      },
+      {
+        "stratum": "T0089",
+        "documents": 3,
+        "correct": 0,
+        "incorrect": 3,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ]
+      },
+      {
+        "stratum": "T0101",
+        "documents": 1,
+        "correct": 1,
+        "incorrect": 0,
+        "incremental_precision": 1.0,
+        "wilson_95": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      {
+        "stratum": "T0115",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "T0207",
+        "documents": 2,
+        "correct": 0,
+        "incorrect": 2,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.6576197724933469
+        ]
+      },
+      {
+        "stratum": "T0222",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "T0240",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "T0298",
+        "documents": 1,
+        "correct": 1,
+        "incorrect": 0,
+        "incremental_precision": 1.0,
+        "wilson_95": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      {
+        "stratum": "T0708",
+        "documents": 1,
+        "correct": 1,
+        "incorrect": 0,
+        "incremental_precision": 1.0,
+        "wilson_95": [
+          0.20654931437723745,
+          1.0
+        ]
+      }
+    ],
+    "support_exact": [
+      {
+        "stratum": "5",
+        "documents": 2,
+        "correct": 2,
+        "incorrect": 0,
+        "incremental_precision": 1.0,
+        "wilson_95": [
+          0.34238022750665303,
+          1.0
+        ]
+      },
+      {
+        "stratum": "6",
+        "documents": 1,
+        "correct": 1,
+        "incorrect": 0,
+        "incremental_precision": 1.0,
+        "wilson_95": [
+          0.20654931437723745,
+          1.0
+        ]
+      },
+      {
+        "stratum": "37",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "48",
+        "documents": 2,
+        "correct": 0,
+        "incorrect": 2,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.6576197724933469
+        ]
+      },
+      {
+        "stratum": "73",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "99",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "133",
+        "documents": 3,
+        "correct": 0,
+        "incorrect": 3,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ]
+      },
+      {
+        "stratum": "165",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "174",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "182",
+        "documents": 2,
+        "correct": 0,
+        "incorrect": 2,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.6576197724933469
+        ]
+      }
+    ],
+    "margin_m0_bin": [
+      {
+        "stratum": "<=.005",
+        "documents": 1,
+        "correct": 0,
+        "incorrect": 1,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.7934506856227626
+        ]
+      },
+      {
+        "stratum": "(.005,.010]",
+        "documents": 4,
+        "correct": 0,
+        "incorrect": 4,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.4898908364545973
+        ]
+      },
+      {
+        "stratum": "(.010,.015]",
+        "documents": 2,
+        "correct": 2,
+        "incorrect": 0,
+        "incremental_precision": 1.0,
+        "wilson_95": [
+          0.34238022750665303,
+          1.0
+        ]
+      },
+      {
+        "stratum": "(.015,.020]",
+        "documents": 8,
+        "correct": 1,
+        "incorrect": 7,
+        "incremental_precision": 0.125,
+        "wilson_95": [
+          0.02241749145005667,
+          0.4708881822128535
+        ]
+      }
+    ],
+    "community_size_bin": [
+      {
+        "stratum": "5-19",
+        "documents": 3,
+        "correct": 3,
+        "incorrect": 0,
+        "incremental_precision": 1.0,
+        "wilson_95": [
+          0.4385029682449546,
+          1.0
+        ]
+      },
+      {
+        "stratum": "20-49",
+        "documents": 3,
+        "correct": 0,
+        "incorrect": 3,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          5.551115123125783e-17,
+          0.5614970317550454
+        ]
+      },
+      {
+        "stratum": "50-99",
+        "documents": 2,
+        "correct": 0,
+        "incorrect": 2,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          0.0,
+          0.6576197724933469
+        ]
+      },
+      {
+        "stratum": "100-199",
+        "documents": 7,
+        "correct": 0,
+        "incorrect": 7,
+        "incremental_precision": 0.0,
+        "wilson_95": [
+          5.551115123125783e-17,
+          0.35433043506668743
+        ]
+      }
+    ]
+  },
+  "cases": [
+    {
+      "case_id": "BLINDDOC-895857D00096",
+      "document_id": "3078",
+      "candidate_community": "T0001",
+      "representative_document_ids": [
+        "3370",
+        "687",
+        "5739",
+        "658"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0001",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.587047461636485,
+      "membership_score_m1": 0.587047461636485,
+      "alternative_score_m0": 0.5778618469623179,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0091856146741671,
+      "margin_m1": 0.587047461636485,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "3444|0.587047461636",
+      "best_external_edge_m0": "3455|0.577861846962",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5778618469623179,
+      "community_size": 99,
+      "m1_correct": false,
+      "margin_m0_bin": "(.005,.010]",
+      "community_size_bin": "50-99"
+    },
+    {
+      "case_id": "BLINDDOC-AC8FF9E52C0A",
+      "document_id": "1958",
+      "candidate_community": "T0009",
+      "representative_document_ids": [
+        "1064",
+        "2199",
+        "1169",
+        "2094"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0009",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5804255150469472,
+      "membership_score_m1": 0.5804255150469472,
+      "alternative_score_m0": 0.5623772225477924,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0180482924991547,
+      "margin_m1": 0.5804255150469472,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "1946|0.580425515047",
+      "best_external_edge_m0": "1952|0.562377222548",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5623772225477924,
+      "community_size": 165,
+      "m1_correct": false,
+      "margin_m0_bin": "(.015,.020]",
+      "community_size_bin": "100-199"
+    },
+    {
+      "case_id": "BLINDDOC-2FB70DA53028",
+      "document_id": "1407",
+      "candidate_community": "T0017",
+      "representative_document_ids": [
+        "1088",
+        "2217",
+        "135",
+        "189"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0017",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5953225896184303,
+      "membership_score_m1": 0.5953225896184303,
+      "alternative_score_m0": 0.5771497062944277,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0181728833240025,
+      "margin_m1": 0.5953225896184303,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "1383|0.595322589618",
+      "best_external_edge_m0": "2144|0.577149706294",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5771497062944277,
+      "community_size": 182,
+      "m1_correct": false,
+      "margin_m0_bin": "(.015,.020]",
+      "community_size_bin": "100-199"
+    },
+    {
+      "case_id": "BLINDDOC-5F6933EDC7B4",
+      "document_id": "1953",
+      "candidate_community": "T0017",
+      "representative_document_ids": [
+        "1088",
+        "2217",
+        "135",
+        "189"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0017",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5854061486005979,
+      "membership_score_m1": 0.5854061486005979,
+      "alternative_score_m0": 0.5762205042256694,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0091856443749285,
+      "margin_m1": 0.5854061486005979,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "1142|0.585406148601",
+      "best_external_edge_m0": "397|0.576220504226",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5762205042256694,
+      "community_size": 182,
+      "m1_correct": false,
+      "margin_m0_bin": "(.005,.010]",
+      "community_size_bin": "100-199"
+    },
+    {
+      "case_id": "BLINDDOC-8F70F625D359",
+      "document_id": "11609",
+      "candidate_community": "T0089",
+      "representative_document_ids": [
+        "15344",
+        "2222",
+        "19043",
+        "19052"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0089",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5908429534907417,
+      "membership_score_m1": 0.5908429534907417,
+      "alternative_score_m0": 0.5746683120533134,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0161746414374283,
+      "margin_m1": 0.5908429534907417,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "7153|0.590842953491",
+      "best_external_edge_m0": "1482|0.574668312053",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5746683120533134,
+      "community_size": 133,
+      "m1_correct": false,
+      "margin_m0_bin": "(.015,.020]",
+      "community_size_bin": "100-199"
+    },
+    {
+      "case_id": "BLINDDOC-C2BE25D1D08F",
+      "document_id": "2928",
+      "candidate_community": "T0089",
+      "representative_document_ids": [
+        "15344",
+        "2222",
+        "19043",
+        "19052"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0089",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5816814870261214,
+      "membership_score_m1": 0.5816814870261214,
+      "alternative_score_m0": 0.5718234473680719,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0098580396580495,
+      "margin_m1": 0.5816814870261214,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "857|0.581681487026",
+      "best_external_edge_m0": "2927|0.571823447368",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5718234473680719,
+      "community_size": 133,
+      "m1_correct": false,
+      "margin_m0_bin": "(.005,.010]",
+      "community_size_bin": "100-199"
+    },
+    {
+      "case_id": "BLINDDOC-71AA25BEA63A",
+      "document_id": "7081",
+      "candidate_community": "T0089",
+      "representative_document_ids": [
+        "15344",
+        "2222",
+        "19043",
+        "19052"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0089",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5873644179245376,
+      "membership_score_m1": 0.5873644179245376,
+      "alternative_score_m0": 0.5712565737274529,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0161078441970847,
+      "margin_m1": 0.5873644179245376,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "18771|0.587364417925",
+      "best_external_edge_m0": "7376|0.571256573727",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5712565737274529,
+      "community_size": 133,
+      "m1_correct": false,
+      "margin_m0_bin": "(.015,.020]",
+      "community_size_bin": "100-199"
+    },
+    {
+      "case_id": "BLINDDOC-7DB27950E54A",
+      "document_id": "11799",
+      "candidate_community": "T0101",
+      "representative_document_ids": [
+        "2435",
+        "837",
+        "2788",
+        "851"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_correcta",
+      "louvain_community": "T0101",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5804845659991223,
+      "membership_score_m1": 0.5804845659991223,
+      "alternative_score_m0": 0.5672835736970158,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0132009923021065,
+      "margin_m1": 0.5804845659991223,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "2788|0.580484565999",
+      "best_external_edge_m0": "19484|0.567283573697",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5672835736970158,
+      "community_size": 6,
+      "m1_correct": true,
+      "margin_m0_bin": "(.010,.015]",
+      "community_size_bin": "5-19"
+    },
+    {
+      "case_id": "BLINDDOC-00817608C58E",
+      "document_id": "6754",
+      "candidate_community": "T0115",
+      "representative_document_ids": [
+        "3212",
+        "6749",
+        "3206",
+        "6724"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0115",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5953717810978056,
+      "membership_score_m1": 0.5953717810978056,
+      "alternative_score_m0": 0.5792787926793107,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0160929884184949,
+      "margin_m1": 0.5953717810978056,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "6709|0.595371781098",
+      "best_external_edge_m0": "6734|0.579278792679",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5792787926793107,
+      "community_size": 174,
+      "m1_correct": false,
+      "margin_m0_bin": "(.015,.020]",
+      "community_size_bin": "100-199"
+    },
+    {
+      "case_id": "BLINDDOC-C03011AD5824",
+      "document_id": "1611",
+      "candidate_community": "T0207",
+      "representative_document_ids": [
+        "1663",
+        "1682",
+        "2043",
+        "2049"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0207",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5883863543099724,
+      "membership_score_m1": 0.5883863543099724,
+      "alternative_score_m0": 0.5797272235210938,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0086591307888785,
+      "margin_m1": 0.5883863543099724,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "1614|0.588386354310",
+      "best_external_edge_m0": "1613|0.579727223521",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5797272235210938,
+      "community_size": 48,
+      "m1_correct": false,
+      "margin_m0_bin": "(.005,.010]",
+      "community_size_bin": "20-49"
+    },
+    {
+      "case_id": "BLINDDOC-237840C8D582",
+      "document_id": "1962",
+      "candidate_community": "T0207",
+      "representative_document_ids": [
+        "1663",
+        "1682",
+        "2043",
+        "2049"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0207",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5956075946979872,
+      "membership_score_m1": 0.5956075946979872,
+      "alternative_score_m0": 0.5770344271763763,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0185731675216108,
+      "margin_m1": 0.5956075946979872,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "1615|0.595607594698",
+      "best_external_edge_m0": "17119|0.577034427176",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5770344271763763,
+      "community_size": 48,
+      "m1_correct": false,
+      "margin_m0_bin": "(.015,.020]",
+      "community_size_bin": "20-49"
+    },
+    {
+      "case_id": "BLINDDOC-13D23323C67E",
+      "document_id": "7376",
+      "candidate_community": "T0222",
+      "representative_document_ids": [
+        "3947",
+        "3984",
+        "6944",
+        "15996"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0222",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5929684238696674,
+      "membership_score_m1": 0.5929684238696674,
+      "alternative_score_m0": 0.5737062723235421,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0192621515461253,
+      "margin_m1": 0.5929684238696674,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "7361|0.592968423870",
+      "best_external_edge_m0": "20236|0.573706272324",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5737062723235421,
+      "community_size": 37,
+      "m1_correct": false,
+      "margin_m0_bin": "(.015,.020]",
+      "community_size_bin": "20-49"
+    },
+    {
+      "case_id": "BLINDDOC-544896729750",
+      "document_id": "15492",
+      "candidate_community": "T0240",
+      "representative_document_ids": [
+        "16324",
+        "4724",
+        "5328",
+        "5591"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_incorrecta",
+      "louvain_community": "T0240",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5808713025767277,
+      "membership_score_m1": 0.5808713025767277,
+      "alternative_score_m0": 0.578069357205965,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0028019453707627,
+      "margin_m1": 0.5808713025767277,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "5495|0.580871302577",
+      "best_external_edge_m0": "2821|0.578069357206",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.578069357205965,
+      "community_size": 73,
+      "m1_correct": false,
+      "margin_m0_bin": "<=.005",
+      "community_size_bin": "50-99"
+    },
+    {
+      "case_id": "BLINDDOC-CDB3DF3FEC18",
+      "document_id": "16798",
+      "candidate_community": "T0298",
+      "representative_document_ids": [
+        "1729",
+        "1741",
+        "1734",
+        "1745"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_correcta",
+      "louvain_community": "T0298",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5847118974506434,
+      "membership_score_m1": 0.5847118974506434,
+      "alternative_score_m0": 0.5744671269728663,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0102447704777771,
+      "margin_m1": 0.5847118974506434,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "1729|0.584711897451",
+      "best_external_edge_m0": "1591|0.574467126973",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5744671269728663,
+      "community_size": 5,
+      "m1_correct": true,
+      "margin_m0_bin": "(.010,.015]",
+      "community_size_bin": "5-19"
+    },
+    {
+      "case_id": "BLINDDOC-B01F4DA82C69",
+      "document_id": "3955",
+      "candidate_community": "T0708",
+      "representative_document_ids": [
+        "3948",
+        "3963",
+        "3938",
+        "3939"
+      ],
+      "state_m0_x": "abstain_low_margin",
+      "state_m1_x": "assigned",
+      "state_change_x": "abstinent_to_assigned",
+      "decision": "asignacion_correcta",
+      "louvain_community": "T0708",
+      "state_m0_y": "abstain_low_margin",
+      "state_m1_y": "assigned",
+      "membership_score_m0": 0.5871373145605954,
+      "membership_score_m1": 0.5871373145605954,
+      "alternative_score_m0": 0.5687792541217147,
+      "alternative_score_m1": 0.0,
+      "margin_m0": 0.0183580604388806,
+      "margin_m1": 0.5871373145605954,
+      "abstention_cause_m0": "abstain_low_margin",
+      "abstention_cause_m1": null,
+      "state_change_y": "abstinent_to_assigned",
+      "best_internal_edge": "3948|0.587137314561",
+      "best_external_edge_m0": "3953|0.568779254122",
+      "best_external_edge_m1": null,
+      "removed_external_edge_score": 0.5687792541217147,
+      "community_size": 5,
+      "m1_correct": true,
+      "margin_m0_bin": "(.015,.020]",
+      "community_size_bin": "5-19"
+    }
+  ],
+  "sources": {
+    "blind_sheet": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\PAQUETE_VALIDACION_MULTI_IA_COMPLETO_2026_07_22\\16_M0_M1_BLIND_REVIEW_SHEET.json",
+      "bytes": 466336,
+      "sha256": "bf75c4bfefd028a946786880af97b7bafeec63e32d39842b3bc04dcb820b16dd"
+    },
+    "sealed_key": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_v1_postcompetition\\17_M0_M1_BLIND_KEY_DO_NOT_OPEN.json",
+      "bytes": 5554,
+      "sha256": "177bb08a45ae82cd44d1ada68a549222cabca03064a69e60563d82efab650fea"
+    },
+    "gpt_adjudication": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\PAQUETE_VALIDACION_MULTI_IA_COMPLETO_2026_07_22\\RESPUESTA_FTD_GPT_5_6_2026_07_22.json",
+      "bytes": 6387,
+      "sha256": "9bb5922b79817facc97f68bf9d7f2502f4e955feb326aaed8ce00912c7babea0"
+    },
+    "claude_adjudication": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\PAQUETE_VALIDACION_MULTI_IA_COMPLETO_2026_07_22\\RESPUESTA_FTD_CLAUDE_SONNET_5_2026_07_22.json",
+      "bytes": 9937,
+      "sha256": "4c2e1ec1a3a6f7da25491b4e6eb80ba4b1da4d4249f25f8d6249e3cfd0cec1a4"
+    },
+    "gemini_historical_invalid": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\PAQUETE_VALIDACION_MULTI_IA_COMPLETO_2026_07_22\\RESPUESTA_FTD_GEMINI_2026_07_22.json",
+      "bytes": 6725,
+      "sha256": "5e4a58fb427a05257cb70bf864e465afc78bbfb3018517742e4abcc77bae4288"
+    },
+    "document_audit": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\v2_m1_experimental\\artifacts\\13_M0_M1_DOCUMENT_LEVEL_CHANGES.csv",
+      "bytes": 755263,
+      "sha256": "1a792b571a3b88c12b0cdf4a386413b3b3f807fe05cb7b4e69246455d3241315"
+    },
+    "aggregate_metrics": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\v2_m1_experimental\\artifacts\\14_M0_M1_AGGREGATE_METRICS.json",
+      "bytes": 380487,
+      "sha256": "12bffc72de3c556af80bb4a16b05ec27d557b762733765d22fce6b2470ae5f68"
+    },
+    "v1_assignments": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\competition\\gpt5.6sol_github_public\\v1\\outputs\\selected\\assignments.csv",
+      "bytes": 283881,
+      "sha256": "524f4a05b20f37cb42d942107434341b284c1f30c5b830bc65e417f473a0fef9"
+    }
+  }
+}

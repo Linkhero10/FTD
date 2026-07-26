@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "frozen_at": "2026-07-22",
+  "artifact_class": "phase2_cross_replica_design_and_audit",
+  "author_system": "GPT-5.6 Sol / FTD-Core",
+  "competitor_system": "Fable 5 / HEBRA",
+  "status": "design_only",
+  "v1_code_modified": false,
+  "v1_parameters_modified": false,
+  "ensemble_designed_or_executed": false,
+  "experiments_executed": false,
+  "empirical_winner_claimed": false,
+  "own_repository_inspected_head": "e01b6da5b4f319f33ca043b996c088469302109f",
+  "own_v1_published_commit_from_performance_lock": "8391b83",
+  "competitor_repository_inspected_head": "cf5ab5e1e6bf22622641970f476367fbd55ba0a3",
+  "predecessor_locks": {
+    "05_FTD_CORE_V1_PERFORMANCE_LOCK.json": {
+      "bytes": 1499,
+      "sha256": "b9af4a7b41c3393502db1e86fba0dc39ca6e10979bc37b45b83575c7507b54d7"
+    },
+    "07_CROSS_REPLICA_LOCK.json": {
+      "bytes": 429,
+      "sha256": "c3c455c49932ddc25e091340ab7ffdc6ecb4dde325af0efb7e9d3805062bf6c3"
+    }
+  },
+  "frozen_artifact": {
+    "path": "08_PHASE2_CANONICAL_REPLICA_RESPONSE_2026_07_22.md",
+    "bytes": 23181,
+    "sha256": "6bb77c2dc78d854ec116c300fdf6eb05618aad8271306946f930fe4926b835f5"
+  }
+}

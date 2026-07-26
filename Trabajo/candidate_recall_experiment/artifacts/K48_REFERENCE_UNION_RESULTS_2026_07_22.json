@@ -1,0 +1,2091 @@
+{
+  "schema_version": 1,
+  "condition": "K48 union strong typed referents",
+  "referent_audit": {
+    "accepted_referents": 317,
+    "rejected_overbroad_referents": 6,
+    "accepted": [
+      {
+        "type": "agreement",
+        "value": "acuerdo codelco-sqm",
+        "evidence": "acuerdo Codelco-SQM",
+        "documents": 46
+      },
+      {
+        "type": "agreement",
+        "value": "acuerdo entre codelco y la",
+        "evidence": "acuerdo entre Codelco y la",
+        "documents": 2
+      },
+      {
+        "type": "agreement",
+        "value": "acuerdo entre codelco y sqm",
+        "evidence": "acuerdo entre Codelco y SQM",
+        "documents": 44
+      },
+      {
+        "type": "agreement",
+        "value": "acuerdo entre codelco y sqm -que",
+        "evidence": "acuerdo entre Codelco y SQM -que",
+        "documents": 2
+      },
+      {
+        "type": "agreement",
+        "value": "acuerdo entre codelco-sqm",
+        "evidence": "acuerdo entre Codelco-SQM.",
+        "documents": 2
+      },
+      {
+        "type": "agreement",
+        "value": "acuerdo entre corfo y sqm",
+        "evidence": "acuerdo entre Corfo y SQM",
+        "documents": 2
+      },
+      {
+        "type": "agreement",
+        "value": "acuerdo entre sqm y codelco",
+        "evidence": "acuerdo entre SQM y Codelco",
+        "documents": 14
+      },
+      {
+        "type": "agreement",
+        "value": "acuerdo entre sqm y la",
+        "evidence": "acuerdo entre SQM y la",
+        "documents": 2
+      },
+      {
+        "type": "agreement",
+        "value": "acuerdo publico-privado",
+        "evidence": "Acuerdo público-privado",
+        "documents": 5
+      },
+      {
+        "type": "agreement",
+        "value": "acuerdo sqm-codelco",
+        "evidence": "acuerdo SQM-Codelco",
+        "documents": 10
+      },
+      {
+        "type": "consultation",
+        "value": "consulta indigena en curso",
+        "evidence": "consulta indígena en curso",
+        "documents": 5
+      },
+      {
+        "type": "consultation",
+        "value": "consulta indigena en la region de atacama",
+        "evidence": "Consulta Indígena en la Región de Atacama",
+        "documents": 3
+      },
+      {
+        "type": "consultation",
+        "value": "consulta indigena para el contrato especial de operacion de litio (ceol) en el sector de laguna verde",
+        "evidence": "Consulta Indígena para el Contrato Especial de Operación de Litio (CEOL) en el sector de Laguna Verde",
+        "documents": 2
+      },
+      {
+        "type": "consultation",
+        "value": "consulta indigena para este pdc",
+        "evidence": "consulta indígena para este PdC",
+        "documents": 2
+      },
+      {
+        "type": "consultation",
+        "value": "consulta indigena por el ceol del salar de maricunga",
+        "evidence": "consulta indígena por el CEOL del Salar de Maricunga",
+        "documents": 2
+      },
+      {
+        "type": "consultation",
+        "value": "consulta indigena por el contrato especial de operacion de litio (ceol) en el salar de agua amarga",
+        "evidence": "Consulta Indígena por el Contrato Especial de Operación de Litio (CEOL) en el Salar de Agua Amarga",
+        "documents": 5
+      },
+      {
+        "type": "consultation",
+        "value": "consulta indigena por un nuevo sistema de tierras",
+        "evidence": "consulta indígena por un nuevo sistema de tierras",
+        "documents": 3
+      },
+      {
+        "type": "docket",
+        "value": "causa r-240-2020",
+        "evidence": "causa R-240-2020",
+        "documents": 2
+      },
+      {
+        "type": "docket",
+        "value": "rol 1",
+        "evidence": "rol 1",
+        "documents": 3
+      },
+      {
+        "type": "docket",
+        "value": "rol 10090-2011",
+        "evidence": "rol 10090-2011",
+        "documents": 2
+      },
+      {
+        "type": "docket",
+        "value": "rol 42",
+        "evidence": "Rol 42",
+        "documents": 2
+      },
+      {
+        "type": "docket",
+        "value": "rol d-12-2022",
+        "evidence": "Rol D-12-2022",
+        "documents": 2
+      },
+      {
+        "type": "docket",
+        "value": "rol d-15-2022",
+        "evidence": "Rol D-15-2022",
+        "documents": 2
+      },
+      {
+        "type": "docket",
+        "value": "rol f-085",
+        "evidence": "ROL F-085",
+        "documents": 3
+      },
+      {
+        "type": "docket",
+        "value": "rol r-2-2022",
+        "evidence": "Rol R-2-2022",
+        "documents": 2
+      },
+      {
+        "type": "docket",
+        "value": "rol r-240-2020",
+        "evidence": "rol R-240-2020",
+        "documents": 2
+      },
+      {
+        "type": "docket",
+        "value": "rol r-241-2010",
+        "evidence": "rol R-241-2010",
+        "documents": 2
+      },
+      {
+        "type": "docket",
+        "value": "rol r-242-2020",
+        "evidence": "rol R-242-2020",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central alfalfal",
+        "evidence": "Central Alfalfal",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central angamos",
+        "evidence": "Central Angamos",
+        "documents": 12
+      },
+      {
+        "type": "installation",
+        "value": "central bocamina",
+        "evidence": "Central Bocamina",
+        "documents": 26
+      },
+      {
+        "type": "installation",
+        "value": "central bombeo paposo",
+        "evidence": "Central Bombeo Paposo",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central castilla",
+        "evidence": "Central Castilla",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "central combinada era",
+        "evidence": "Central Combinada ERA",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "central diesel",
+        "evidence": "Central Diésel",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central diesel iquique",
+        "evidence": "Central Diésel Iquique",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central geotermica cerro pabellon",
+        "evidence": "Central Geotérmica Cerro Pabellón",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central guacolda",
+        "evidence": "Central Guacolda",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "central hidroela",
+        "evidence": "Central HidroelÃ",
+        "documents": 9
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica",
+        "evidence": "Central Hidroeléctrica",
+        "documents": 24
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica anihuerraqui",
+        "evidence": "Central Hidroeléctrica Añihuerraqui",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica los lagos",
+        "evidence": "Central Hidroeléctrica Los Lagos",
+        "documents": 5
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica los maquis",
+        "evidence": "Central Hidroeléctrica Los Maquis",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica neltume",
+        "evidence": "Central Hidroeléctrica Neltume",
+        "documents": 6
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica osorno",
+        "evidence": "Central Hidroeléctrica Osorno",
+        "documents": 6
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica pullinque",
+        "evidence": "Central Hidroeléctrica Pullinque",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica ralco",
+        "evidence": "Central Hidroeléctrica Ralco",
+        "documents": 7
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica rio picoiquen",
+        "evidence": "Central Hidroeléctrica Río Picoiquén",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica rucalhue",
+        "evidence": "Central Hidroeléctrica Rucalhue",
+        "documents": 8
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica rucatayo",
+        "evidence": "Central Hidroeléctrica Rucatayo",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central hidroelectrica san pedro",
+        "evidence": "Central Hidroeléctrica San Pedro",
+        "documents": 9
+      },
+      {
+        "type": "installation",
+        "value": "central hidronuble",
+        "evidence": "Central Hidroñuble",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central las lajas",
+        "evidence": "Central Las Lajas",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central neltume",
+        "evidence": "Central Neltume",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central norgener",
+        "evidence": "Central Norgener",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central nuble",
+        "evidence": "Central Ñuble",
+        "documents": 5
+      },
+      {
+        "type": "installation",
+        "value": "central osorno",
+        "evidence": "Central Osorno",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central pangue",
+        "evidence": "Central Pangue",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "central ralco",
+        "evidence": "Central Ralco",
+        "documents": 10
+      },
+      {
+        "type": "installation",
+        "value": "central rucalhue",
+        "evidence": "Central Rucalhue",
+        "documents": 17
+      },
+      {
+        "type": "installation",
+        "value": "central san pedro",
+        "evidence": "Central San Pedro",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central santa maria",
+        "evidence": "Central Santa María",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central tarapaca",
+        "evidence": "Central Tarapacá",
+        "documents": 10
+      },
+      {
+        "type": "installation",
+        "value": "central termica andino",
+        "evidence": "Central Térmica Andino",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central termica tocopilla",
+        "evidence": "Central Térmica Tocopilla",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central termoela",
+        "evidence": "Central TermoelÃ",
+        "documents": 9
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica",
+        "evidence": "Central Termoeléctrica",
+        "documents": 10
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica andina",
+        "evidence": "Central Termoeléctrica Andina",
+        "documents": 11
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica andina spa",
+        "evidence": "Central Termoeléctrica Andina SpA",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica angamos",
+        "evidence": "Central Termoeléctrica Angamos",
+        "documents": 12
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica bocamina",
+        "evidence": "Central Termoeléctrica Bocamina",
+        "documents": 14
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica bocamina segunda",
+        "evidence": "Central Termoeléctrica Bocamina Segunda",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica castilla",
+        "evidence": "Central Termoeléctrica Castilla",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica cochrane",
+        "evidence": "Central Termoeléctrica Cochrane",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica guacolda",
+        "evidence": "Central Termoeléctrica Guacolda",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica hornitos",
+        "evidence": "Central Termoeléctrica Hornitos",
+        "documents": 11
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica mejillones",
+        "evidence": "Central Termoeléctrica Mejillones",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica mejillones unidad",
+        "evidence": "Central Termoeléctrica Mejillones Unidad",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica norgener",
+        "evidence": "Central Termoeléctrica Norgener",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica santa maria",
+        "evidence": "Central Termoeléctrica Santa María",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica tarapaca",
+        "evidence": "Central Termoeléctrica Tarapacá",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "central termoelectrica ventanas",
+        "evidence": "Central Termoeléctrica Ventanas",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "central ventanas",
+        "evidence": "Central Ventanas",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "embalse ancoa",
+        "evidence": "Embalse Ancoa",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "embalse chacrillas",
+        "evidence": "Embalse Chacrillas",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "embalse nueva",
+        "evidence": "Embalse Nueva",
+        "documents": 5
+      },
+      {
+        "type": "installation",
+        "value": "embalse punilla",
+        "evidence": "Embalse Punilla",
+        "documents": 21
+      },
+      {
+        "type": "installation",
+        "value": "embalse zapallar",
+        "evidence": "Embalse Zapallar",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "fundicion chagres",
+        "evidence": "Fundición Chagres",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "fundicion codelco division ventanas",
+        "evidence": "Fundición Codelco División Ventanas",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "fundicion codelco ventanas",
+        "evidence": "Fundición Codelco Ventanas",
+        "documents": 13
+      },
+      {
+        "type": "installation",
+        "value": "fundicion hernan videla lira",
+        "evidence": "Fundición Hernán Videla Lira",
+        "documents": 8
+      },
+      {
+        "type": "installation",
+        "value": "fundicion paipote",
+        "evidence": "Fundición Paipote",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "fundicion potrerillos",
+        "evidence": "Fundición Potrerillos",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "mina escondida",
+        "evidence": "Mina Escondida",
+        "documents": 8
+      },
+      {
+        "type": "installation",
+        "value": "mina invierno",
+        "evidence": "Mina Invierno",
+        "documents": 5
+      },
+      {
+        "type": "installation",
+        "value": "mina los bronces",
+        "evidence": "Mina Los Bronces",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "mina los colorados",
+        "evidence": "Mina Los Colorados",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "mina ministro hales",
+        "evidence": "Mina Ministro Hales",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera albemarle",
+        "evidence": "Minera Albemarle",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera albemarle ltda",
+        "evidence": "Minera Albemarle Ltda",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera andes iron",
+        "evidence": "Minera Andes Iron",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera arqueros",
+        "evidence": "Minera Arqueros",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera aspromin spa",
+        "evidence": "Minera Aspromin SpA",
+        "documents": 5
+      },
+      {
+        "type": "installation",
+        "value": "minera campanario",
+        "evidence": "Minera Campanario",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera cerro colorado",
+        "evidence": "Minera Cerro Colorado",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera dominga",
+        "evidence": "Minera Dominga",
+        "documents": 15
+      },
+      {
+        "type": "installation",
+        "value": "minera escondida",
+        "evidence": "Minera Escondida",
+        "documents": 38
+      },
+      {
+        "type": "installation",
+        "value": "minera escondida limitada",
+        "evidence": "Minera Escondida Limitada",
+        "documents": 5
+      },
+      {
+        "type": "installation",
+        "value": "minera escondida ltda",
+        "evidence": "Minera Escondida Ltda",
+        "documents": 5
+      },
+      {
+        "type": "installation",
+        "value": "minera lumina copper chile",
+        "evidence": "Minera Lumina Copper Chile",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "minera maricunga",
+        "evidence": "Minera Maricunga",
+        "documents": 5
+      },
+      {
+        "type": "installation",
+        "value": "minera michilla",
+        "evidence": "Minera Michilla",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "minera nevada",
+        "evidence": "Minera Nevada",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera nevada spa",
+        "evidence": "Minera Nevada SpA",
+        "documents": 7
+      },
+      {
+        "type": "installation",
+        "value": "minera ojos",
+        "evidence": "Minera Ojos",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera pelambres",
+        "evidence": "Minera Pelambres",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "minera regional",
+        "evidence": "Minera Regional",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera rosario",
+        "evidence": "Minera Rosario",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera rosario-puente alto",
+        "evidence": "Minera Rosario-Puente Alto",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera salar blanco",
+        "evidence": "Minera Salar Blanco",
+        "documents": 12
+      },
+      {
+        "type": "installation",
+        "value": "minera spence",
+        "evidence": "Minera Spence",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "minera tarar",
+        "evidence": "Minera Tarar",
+        "documents": 16
+      },
+      {
+        "type": "installation",
+        "value": "minera tarar spa",
+        "evidence": "Minera Tarar SpA",
+        "documents": 23
+      },
+      {
+        "type": "installation",
+        "value": "minera teck quebrada blanca",
+        "evidence": "Minera Teck Quebrada Blanca",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "minera vizcachitas",
+        "evidence": "Minera Vizcachitas",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "minera vizcachitas holding",
+        "evidence": "Minera Vizcachitas Holding",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "minera zaldivar",
+        "evidence": "Minera Zaldívar",
+        "documents": 14
+      },
+      {
+        "type": "installation",
+        "value": "minera zaldivar spa",
+        "evidence": "Minera Zaldívar SpA",
+        "documents": 6
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico altos",
+        "evidence": "Parque Eólico Altos",
+        "documents": 5
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico arauco",
+        "evidence": "Parque Eólico Arauco",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico aurora",
+        "evidence": "Parque Eólico Aurora",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico calama",
+        "evidence": "Parque Eólico Calama",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico caman",
+        "evidence": "Parque Eólico Camán",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico campo lindo",
+        "evidence": "Parque Eólico Campo Lindo",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico cardonal",
+        "evidence": "Parque Eólico Cardonal",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico cerrillos",
+        "evidence": "Parque Eólico Cerrillos",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico chiloe",
+        "evidence": "Parque Eólico Chiloé",
+        "documents": 30
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico ckhuri",
+        "evidence": "Parque Eólico Ckhúri",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico coloane",
+        "evidence": "Parque Eólico Coloane",
+        "documents": 7
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico faro",
+        "evidence": "Parque Eólico Faro",
+        "documents": 15
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico los cerrillos",
+        "evidence": "Parque Eólico Los Cerrillos",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico los coihues",
+        "evidence": "Parque Eólico Los Coihues",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico los trigales spa",
+        "evidence": "Parque Eólico Los Trigales SpA",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico malleco",
+        "evidence": "Parque Eólico Malleco",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico manantiales",
+        "evidence": "Parque Eólico Manantiales",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico mesamavida",
+        "evidence": "Parque Eólico Mesamávida",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico negrete",
+        "evidence": "Parque Eólico Negrete",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico ovejera sur",
+        "evidence": "Parque Eólico Ovejera Sur",
+        "documents": 5
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico pichilingue",
+        "evidence": "Parque Eólico Pichilingue",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico pililin",
+        "evidence": "Parque Eólico Pililín",
+        "documents": 6
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico san andres",
+        "evidence": "Parque Eólico San Andrés",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico san andres spa",
+        "evidence": "Parque Eólico San Andrés SpA",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico san carlos",
+        "evidence": "Parque Eólico San Carlos",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico san pedro",
+        "evidence": "Parque Eólico San Pedro",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico talinay",
+        "evidence": "Parque Eólico Talinay",
+        "documents": 11
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico taltal",
+        "evidence": "Parque Eólico Taltal",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico tubul",
+        "evidence": "Parque Eólico Tubul",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "parque eolico viento sur",
+        "evidence": "Parque Eólico Viento Sur",
+        "documents": 6
+      },
+      {
+        "type": "installation",
+        "value": "planta arauco",
+        "evidence": "Planta Arauco",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "planta cloruro",
+        "evidence": "Planta Cloruro",
+        "documents": 11
+      },
+      {
+        "type": "installation",
+        "value": "planta cogeneradora",
+        "evidence": "Planta Cogeneradora",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "planta concentradora",
+        "evidence": "Planta Concentradora",
+        "documents": 4
+      },
+      {
+        "type": "installation",
+        "value": "planta desaladora",
+        "evidence": "Planta Desaladora",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "planta desalinizadora",
+        "evidence": "Planta Desalinizadora",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "planta diesel",
+        "evidence": "Planta Diésel",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "planta h2v",
+        "evidence": "Planta H2V",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "planta piloto",
+        "evidence": "Planta Piloto",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "planta salar",
+        "evidence": "Planta Salar",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "planta solar",
+        "evidence": "Planta Solar",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "termoelectrica aes gener",
+        "evidence": "Termoeléctrica AES Gener",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "termoelectrica bocamina",
+        "evidence": "Termoeléctrica Bocamina",
+        "documents": 7
+      },
+      {
+        "type": "installation",
+        "value": "termoelectrica castilla",
+        "evidence": "Termoeléctrica Castilla",
+        "documents": 6
+      },
+      {
+        "type": "installation",
+        "value": "termoelectrica cochrane",
+        "evidence": "Termoeléctrica Cochrane",
+        "documents": 2
+      },
+      {
+        "type": "installation",
+        "value": "termoelectrica guacolda",
+        "evidence": "Termoeléctrica Guacolda",
+        "documents": 9
+      },
+      {
+        "type": "installation",
+        "value": "termoelectrica norgener",
+        "evidence": "Termoeléctrica Norgener",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "termoelectrica santa maria",
+        "evidence": "Termoeléctrica Santa María",
+        "documents": 6
+      },
+      {
+        "type": "installation",
+        "value": "termoelectrica ventanas",
+        "evidence": "Termoeléctrica Ventanas",
+        "documents": 3
+      },
+      {
+        "type": "installation",
+        "value": "tranque ovejeria",
+        "evidence": "Tranque Ovejería",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto adaptacion operacional",
+        "evidence": "proyecto Adaptación Operacional",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto agua viva",
+        "evidence": "proyecto AGUA VIVA",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto alba",
+        "evidence": "proyecto Alba",
+        "documents": 7
+      },
+      {
+        "type": "project",
+        "value": "proyecto alto maipo",
+        "evidence": "proyecto Alto Maipo",
+        "documents": 49
+      },
+      {
+        "type": "project",
+        "value": "proyecto blanco",
+        "evidence": "proyecto Blanco",
+        "documents": 5
+      },
+      {
+        "type": "project",
+        "value": "proyecto cabo negro",
+        "evidence": "proyecto Cabo Negro",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto campanario",
+        "evidence": "proyecto Campanario",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto cardones polpaico",
+        "evidence": "proyecto Cardones Polpaico",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto cardones-polpaico",
+        "evidence": "proyecto Cardones-Polpaico",
+        "documents": 6
+      },
+      {
+        "type": "project",
+        "value": "proyecto caserones",
+        "evidence": "proyecto Caserones",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto castilla",
+        "evidence": "proyecto Castilla",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto central",
+        "evidence": "proyecto Central",
+        "documents": 8
+      },
+      {
+        "type": "project",
+        "value": "proyecto central hidroela",
+        "evidence": "proyecto Central HidroelÃ",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto central hidroelectrica",
+        "evidence": "proyecto Central Hidroeléctrica",
+        "documents": 7
+      },
+      {
+        "type": "project",
+        "value": "proyecto central hidroelectrica neltume",
+        "evidence": "proyecto Central Hidroeléctrica Neltume",
+        "documents": 6
+      },
+      {
+        "type": "project",
+        "value": "proyecto central hidroelectrica rucalhue",
+        "evidence": "proyecto Central Hidroeléctrica Rucalhue",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto central nuble",
+        "evidence": "proyecto Central Ñuble",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto central rucalhue",
+        "evidence": "proyecto Central Rucalhue",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto centro integral",
+        "evidence": "proyecto Centro Integral",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto cigri",
+        "evidence": "proyecto Cigri",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto comahue",
+        "evidence": "proyecto Comahue",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto copiaport-e",
+        "evidence": "proyecto Copiaport-e",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto cruz grande",
+        "evidence": "proyecto Cruz Grande",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto domingo",
+        "evidence": "proyecto Domingo",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto embalse",
+        "evidence": "proyecto Embalse",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto embalse ancoa",
+        "evidence": "proyecto Embalse Ancoa",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto embalse nueva",
+        "evidence": "proyecto Embalse Nueva",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto embalse punilla",
+        "evidence": "proyecto Embalse Punilla",
+        "documents": 10
+      },
+      {
+        "type": "project",
+        "value": "proyecto energaa verde austral",
+        "evidence": "proyecto EnergÃa Verde Austral",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto energetico hidroaysen",
+        "evidence": "proyecto energético HidroAysén",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto energia verde austral",
+        "evidence": "proyecto Energía Verde Austral",
+        "documents": 5
+      },
+      {
+        "type": "project",
+        "value": "proyecto eolico faro",
+        "evidence": "proyecto eólico Faro",
+        "documents": 8
+      },
+      {
+        "type": "project",
+        "value": "proyecto eva",
+        "evidence": "proyecto EVA",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto extension",
+        "evidence": "proyecto Extensión",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto faro",
+        "evidence": "proyecto Faro",
+        "documents": 12
+      },
+      {
+        "type": "project",
+        "value": "proyecto fic",
+        "evidence": "proyecto FIC",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto fue",
+        "evidence": "proyecto\nFue",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto gef",
+        "evidence": "proyecto GEF",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto gente grande",
+        "evidence": "proyecto Gente Grande",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto gnl penco lirquen",
+        "evidence": "proyecto GNL Penco Lirquén",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto hidroaysen",
+        "evidence": "proyecto HidroAysén",
+        "documents": 39
+      },
+      {
+        "type": "project",
+        "value": "proyecto hidronuble",
+        "evidence": "proyecto HidroÑuble",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto hnh energy",
+        "evidence": "proyecto HNH Energy",
+        "documents": 6
+      },
+      {
+        "type": "project",
+        "value": "proyecto huerto solar",
+        "evidence": "proyecto Huerto Solar",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto hyex",
+        "evidence": "proyecto HyEx",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto inco",
+        "evidence": "proyecto INCO",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto inna",
+        "evidence": "proyecto INNA",
+        "documents": 29
+      },
+      {
+        "type": "project",
+        "value": "proyecto kimal",
+        "evidence": "proyecto Kimal",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto kimal-lo aguirre",
+        "evidence": "proyecto Kimal-Lo Aguirre",
+        "documents": 7
+      },
+      {
+        "type": "project",
+        "value": "proyecto kimalalo aguirre",
+        "evidence": "proyecto KimalâLo Aguirre",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto kuska",
+        "evidence": "proyecto Kuska",
+        "documents": 5
+      },
+      {
+        "type": "project",
+        "value": "proyecto laguna verde",
+        "evidence": "proyecto Laguna Verde",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto las salinas",
+        "evidence": "proyecto Las Salinas",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto linea",
+        "evidence": "proyecto Línea",
+        "documents": 9
+      },
+      {
+        "type": "project",
+        "value": "proyecto los bronces",
+        "evidence": "proyecto Los Bronces",
+        "documents": 4
+      },
+      {
+        "type": "project",
+        "value": "proyecto los bronces integrado",
+        "evidence": "proyecto Los Bronces Integrado",
+        "documents": 10
+      },
+      {
+        "type": "project",
+        "value": "proyecto los condores",
+        "evidence": "proyecto Los Cóndores",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto los lagos",
+        "evidence": "proyecto Los Lagos",
+        "documents": 4
+      },
+      {
+        "type": "project",
+        "value": "proyecto mapa",
+        "evidence": "proyecto MAPA",
+        "documents": 5
+      },
+      {
+        "type": "project",
+        "value": "proyecto maratue",
+        "evidence": "proyecto Maratué",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto mejoramiento ruta j-80",
+        "evidence": "proyecto Mejoramiento Ruta J-80",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero arbiodo",
+        "evidence": "proyecto minero Arbiodo",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero blanco",
+        "evidence": "proyecto minero Blanco",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero campanario",
+        "evidence": "proyecto minero Campanario",
+        "documents": 4
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero caserones",
+        "evidence": "proyecto minero Caserones",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero comahue",
+        "evidence": "proyecto minero Comahue",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero dominga",
+        "evidence": "proyecto minero Dominga",
+        "documents": 42
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero los bronces",
+        "evidence": "proyecto minero Los Bronces",
+        "documents": 5
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero los bronces integrado",
+        "evidence": "proyecto minero Los Bronces Integrado",
+        "documents": 9
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero los pelambres",
+        "evidence": "proyecto minero Los Pelambres",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero pascua lama",
+        "evidence": "proyecto minero Pascua Lama",
+        "documents": 14
+      },
+      {
+        "type": "project",
+        "value": "proyecto minero quebrada blanca",
+        "evidence": "proyecto Minero Quebrada Blanca",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto nueva union",
+        "evidence": "proyecto Nueva Unión",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto octopus",
+        "evidence": "proyecto Octopus",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto osorno",
+        "evidence": "proyecto Osorno",
+        "documents": 4
+      },
+      {
+        "type": "project",
+        "value": "proyecto ovejeria",
+        "evidence": "proyecto Ovejería",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto paloma",
+        "evidence": "proyecto Paloma",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto pampa hermosa",
+        "evidence": "proyecto Pampa Hermosa",
+        "documents": 7
+      },
+      {
+        "type": "project",
+        "value": "proyecto pao",
+        "evidence": "proyecto PAO",
+        "documents": 4
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque ea3lico ovejera",
+        "evidence": "proyecto Parque EÃ³lico Ovejera",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico",
+        "evidence": "proyecto Parque Eólico",
+        "documents": 9
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico altos",
+        "evidence": "proyecto Parque Eólico Altos",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico chiloe",
+        "evidence": "proyecto Parque Eólico Chiloé",
+        "documents": 12
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico faro",
+        "evidence": "proyecto Parque Eólico Faro",
+        "documents": 6
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico los",
+        "evidence": "proyecto Parque Eólico Los",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico mesamavida",
+        "evidence": "proyecto Parque Eólico Mesamavida",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico negrete",
+        "evidence": "proyecto Parque Eólico Negrete",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico ovejera",
+        "evidence": "proyecto Parque Eólico Ovejera",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico pililin",
+        "evidence": "proyecto Parque Eólico Pililín",
+        "documents": 4
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico san",
+        "evidence": "proyecto Parque Eólico San",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto parque eolico viento",
+        "evidence": "proyecto Parque Eólico Viento",
+        "documents": 4
+      },
+      {
+        "type": "project",
+        "value": "proyecto pascua lama",
+        "evidence": "proyecto Pascua Lama",
+        "documents": 37
+      },
+      {
+        "type": "project",
+        "value": "proyecto plan",
+        "evidence": "proyecto Plan",
+        "documents": 7
+      },
+      {
+        "type": "project",
+        "value": "proyecto planta",
+        "evidence": "proyecto Planta",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto por",
+        "evidence": "proyecto\nPor",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto puerto exterior",
+        "evidence": "proyecto Puerto Exterior",
+        "documents": 4
+      },
+      {
+        "type": "project",
+        "value": "proyecto punilla",
+        "evidence": "proyecto Punilla",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto punta alcalde",
+        "evidence": "proyecto Punta Alcalde",
+        "documents": 4
+      },
+      {
+        "type": "project",
+        "value": "proyecto punta delgada",
+        "evidence": "proyecto Punta Delgada",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto quebrada blanca",
+        "evidence": "proyecto Quebrada Blanca",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto rajo inca",
+        "evidence": "proyecto Rajo Inca",
+        "documents": 5
+      },
+      {
+        "type": "project",
+        "value": "proyecto ralco",
+        "evidence": "proyecto Ralco",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto rincon",
+        "evidence": "proyecto Rincon",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto rinconada solar",
+        "evidence": "proyecto Rinconada Solar",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto rucalhue",
+        "evidence": "proyecto Rucalhue",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto salar blanco",
+        "evidence": "proyecto Salar Blanco",
+        "documents": 6
+      },
+      {
+        "type": "project",
+        "value": "proyecto salar futuro",
+        "evidence": "proyecto Salar Futuro",
+        "documents": 12
+      },
+      {
+        "type": "project",
+        "value": "proyecto salares alto andinos",
+        "evidence": "proyecto Salares Alto Andinos",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto salares altoandinos",
+        "evidence": "proyecto Salares Altoandinos",
+        "documents": 7
+      },
+      {
+        "type": "project",
+        "value": "proyecto sistema",
+        "evidence": "proyecto Sistema",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto terminal gnl penco-lirquen",
+        "evidence": "proyecto Terminal GNL Penco-Lirquén",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto termoelectrica castilla",
+        "evidence": "proyecto Termoeléctrica Castilla",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto uno",
+        "evidence": "proyecto\nUno",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto viento sur",
+        "evidence": "proyecto Viento Sur",
+        "documents": 2
+      },
+      {
+        "type": "project",
+        "value": "proyecto volta",
+        "evidence": "proyecto Volta",
+        "documents": 22
+      },
+      {
+        "type": "project",
+        "value": "proyecto wte",
+        "evidence": "proyecto WTE",
+        "documents": 3
+      },
+      {
+        "type": "project",
+        "value": "proyecto wte araucania",
+        "evidence": "proyecto WTE Araucanía",
+        "documents": 7
+      },
+      {
+        "type": "salar",
+        "value": "salar de agua amarga",
+        "evidence": "Salar de Agua Amarga",
+        "documents": 6
+      },
+      {
+        "type": "salar",
+        "value": "salar de atacama el",
+        "evidence": "Salar de Atacama\nEl",
+        "documents": 5
+      },
+      {
+        "type": "salar",
+        "value": "salar de atacama el salar",
+        "evidence": "Salar de Atacama\nEl Salar",
+        "documents": 3
+      },
+      {
+        "type": "salar",
+        "value": "salar de atacama la",
+        "evidence": "Salar de Atacama\nLa",
+        "documents": 14
+      },
+      {
+        "type": "salar",
+        "value": "salar de atacama las",
+        "evidence": "Salar de Atacama\nLas",
+        "documents": 2
+      },
+      {
+        "type": "salar",
+        "value": "salar de atacama-",
+        "evidence": "Salar de Atacama-",
+        "documents": 2
+      },
+      {
+        "type": "salar",
+        "value": "salar de atacamaa",
+        "evidence": "Salar de Atacamaâ",
+        "documents": 6
+      },
+      {
+        "type": "salar",
+        "value": "salar de gorbea",
+        "evidence": "Salar de Gorbea",
+        "documents": 2
+      },
+      {
+        "type": "salar",
+        "value": "salar de llamara",
+        "evidence": "Salar de Llamara",
+        "documents": 8
+      },
+      {
+        "type": "salar",
+        "value": "salar de maricunga spa",
+        "evidence": "Salar de Maricunga SpA",
+        "documents": 6
+      },
+      {
+        "type": "salar",
+        "value": "salar de maricungaa",
+        "evidence": "Salar de Maricungaâ",
+        "documents": 2
+      },
+      {
+        "type": "salar",
+        "value": "salar de ollaga1⁄4e",
+        "evidence": "Salar de OllagÃ¼e",
+        "documents": 2
+      },
+      {
+        "type": "salar",
+        "value": "salar de ollague",
+        "evidence": "Salar de Ollagüe",
+        "documents": 6
+      },
+      {
+        "type": "salar",
+        "value": "salar de pedernales",
+        "evidence": "Salar de Pedernales",
+        "documents": 18
+      },
+      {
+        "type": "salar",
+        "value": "salar de piedra parada",
+        "evidence": "Salar de Piedra Parada",
+        "documents": 2
+      },
+      {
+        "type": "salar",
+        "value": "salar de punta negra",
+        "evidence": "Salar de Punta Negra",
+        "documents": 15
+      },
+      {
+        "type": "salar",
+        "value": "salar de puntas negras",
+        "evidence": "Salar de Puntas Negras",
+        "documents": 2
+      },
+      {
+        "type": "salar",
+        "value": "salar de surire",
+        "evidence": "Salar de Surire",
+        "documents": 9
+      },
+      {
+        "type": "salar",
+        "value": "salar de surire mas",
+        "evidence": "Salar de Surire\nMás",
+        "documents": 2
+      },
+      {
+        "type": "salar",
+        "value": "salar de tara",
+        "evidence": "Salar de Tara",
+        "documents": 5
+      },
+      {
+        "type": "salar",
+        "value": "salar de uyuni",
+        "evidence": "Salar de Uyuni",
+        "documents": 6
+      }
+    ],
+    "rejected": [
+      {
+        "type": "consultation",
+        "value": "consulta indigena",
+        "evidence": "consulta indígena",
+        "documents": 212,
+        "reason": "overbroad_group"
+      },
+      {
+        "type": "installation",
+        "value": "fundicion ventanas",
+        "evidence": "Fundición Ventanas",
+        "documents": 94,
+        "reason": "overbroad_group"
+      },
+      {
+        "type": "installation",
+        "value": "minera los pelambres",
+        "evidence": "Minera Los Pelambres",
+        "documents": 81,
+        "reason": "overbroad_group"
+      },
+      {
+        "type": "project",
+        "value": "proyecto dominga",
+        "evidence": "proyecto Dominga",
+        "documents": 115,
+        "reason": "overbroad_group"
+      },
+      {
+        "type": "salar",
+        "value": "salar de atacama",
+        "evidence": "Salar de Atacama",
+        "documents": 327,
+        "reason": "overbroad_group"
+      },
+      {
+        "type": "salar",
+        "value": "salar de maricunga",
+        "evidence": "Salar de Maricunga",
+        "documents": 95,
+        "reason": "overbroad_group"
+      }
+    ],
+    "candidate_pairs": 11256,
+    "max_group_size": 80
+  },
+  "knn_k48_candidates": 137609,
+  "reference_candidates": 11256,
+  "union_candidates": 145338,
+  "reference_only_candidates": 7729,
+  "knn_candidates_removed": 0,
+  "metrics": {
+    "configuration": {
+      "nearest_neighbors": 48,
+      "max_gap_days": 1095,
+      "minimum_edge_score": 0.58,
+      "min_support": 5,
+      "min_margin": 0.02,
+      "seed": 123,
+      "mechanism": "louvain"
+    },
+    "metrics": {
+      "documents": 3742,
+      "assigned": 2273,
+      "abstained": 1469,
+      "coverage": 0.6074291822554784,
+      "trajectories": 50,
+      "candidate_pairs": 145338,
+      "candidates_per_document": 77.67931587386424,
+      "generated_links": 49011,
+      "retained_edges": 17498,
+      "communities": 1185,
+      "strict_pairs": 63,
+      "strict_candidate_rate": 0.6507936507936508,
+      "strict_post_scoring_link_rate": 0.5396825396825397,
+      "strict_retained_edge_rate": 0.4444444444444444,
+      "strict_same_community_rate": 0.7936507936507936,
+      "strict_end_to_end_success_rate": 0.36507936507936506,
+      "macro_pairs": 42,
+      "macro_candidate_rate": 0.38095238095238093,
+      "macro_post_scoring_link_rate": 0.3333333333333333,
+      "macro_retained_edge_rate": 0.09523809523809523,
+      "macro_same_community_rate": 0.6428571428571429,
+      "macro_end_to_end_success_rate": 0.023809523809523808,
+      "hard_negative_pairs": 32,
+      "hard_negative_candidate_rate": 0.125,
+      "hard_negative_post_scoring_link_rate": 0.0625,
+      "hard_negative_retained_edge_rate": 0.0,
+      "hard_negative_same_community_rate": 1.0,
+      "hard_negative_end_to_end_success_rate": 0.0,
+      "reference_evaluated": 2273,
+      "reference_weighted_purity": 0.7056753189617246,
+      "reference_ari": 0.4795809990895564,
+      "reference_nmi": 0.6631514983073549,
+      "runtime_seconds": 22.281595500011463,
+      "python_peak_memory_bytes": 46916491
+    },
+    "failure_funnel": {
+      "positivo_estricto": {
+        "pairs": 63,
+        "failure_stages": {
+          "below_edge_threshold": 13,
+          "low_margin": 5,
+          "missing_knn_candidate": 22,
+          "success": 23
+        }
+      },
+      "positivo_macroprocesual": {
+        "pairs": 42,
+        "failure_stages": {
+          "below_edge_threshold": 10,
+          "different_partition": 2,
+          "low_margin": 1,
+          "missing_knn_candidate": 26,
+          "outside_time_window": 2,
+          "success": 1
+        }
+      },
+      "negativo_dificil": {
+        "pairs": 32,
+        "failure_stages": {
+          "below_edge_threshold": 4,
+          "missing_knn_candidate": 28
+        }
+      },
+      "indeterminado": {
+        "pairs": 22,
+        "failure_stages": {
+          "below_edge_threshold": 4,
+          "low_margin": 1,
+          "missing_knn_candidate": 15,
+          "success": 2
+        }
+      }
+    },
+    "added_pair_precision_vs_k48": {
+      "added_adjudicated_pairs": 6,
+      "evaluable_added_pairs": 6,
+      "strict_positives": 6,
+      "macro_or_strict_positives": 6,
+      "hard_negatives": 0,
+      "strict_precision": 1.0,
+      "any_positive_precision": 1.0,
+      "limited_to_locked_adjudicated_subset": true
+    },
+    "partition_change_vs_k48": {
+      "shared_ids": 3742,
+      "partition_ari": 0.915488474891933,
+      "same_label_proportion_not_permutation_invariant": 0.026456440406199894
+    },
+    "seed_stability": [
+      {
+        "seed": 42,
+        "shared_ids": 3742,
+        "partition_ari": 0.9244703306608164,
+        "same_label_proportion_not_permutation_invariant": 0.556654195617317,
+        "ari": 0.9795356297127908,
+        "nmi": 0.9790385328042946
+      },
+      {
+        "seed": 123,
+        "shared_ids": 3742,
+        "partition_ari": 1.0,
+        "same_label_proportion_not_permutation_invariant": 1.0,
+        "ari": 1.0,
+        "nmi": 1.0
+      },
+      {
+        "seed": 2024,
+        "shared_ids": 3742,
+        "partition_ari": 0.864574151089107,
+        "same_label_proportion_not_permutation_invariant": 0.1969535008017103,
+        "ari": 0.9407151991696323,
+        "nmi": 0.9303732671837261
+      }
+    ]
+  },
+  "selected_as_recommended_condition": false,
+  "precision_scope": "Only locked adjudicated pairs can contribute to precision; unlabeled reference pairs are not treated as correct."
+}

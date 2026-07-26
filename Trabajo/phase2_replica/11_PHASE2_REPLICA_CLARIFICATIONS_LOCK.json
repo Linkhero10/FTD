@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "frozen_at": "2026-07-22",
+  "artifact_class": "phase2_replica_methodological_clarifications",
+  "original_report": {
+    "path": "08_PHASE2_CANONICAL_REPLICA_RESPONSE_2026_07_22.md",
+    "bytes": 23181,
+    "sha256": "6bb77c2dc78d854ec116c300fdf6eb05618aad8271306946f930fe4926b835f5"
+  },
+  "clarifications_addendum": {
+    "path": "10_PHASE2_REPLICA_CLARIFICATIONS_2026_07_22.md",
+    "bytes": 13671,
+    "sha256": "ec2a32f796c866f049e6fe480c35cf917b2a1f5b55d6eb3e5de4963c0f5c6904"
+  },
+  "v1_code_modified": false,
+  "experiments_executed": false,
+  "original_report_modified": false,
+  "empirical_winner_claimed": false
+}

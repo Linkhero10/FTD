@@ -1,0 +1,6 @@
+D:/Analisis conflictos/01_proyecto_universidad/09_metodologia/faro_model_research/competition/FTD/Fuentes/repositorios_historicos/gpt5.6sol_v2_m1_experimental_all_refs.bundle is okay
+The bundle contains these 2 refs:
+ccb5b906577a1a6247bdcff1e8461ecc96ee383d refs/heads/codex/ftd-v2-m1-experimental
+ccb5b906577a1a6247bdcff1e8461ecc96ee383d HEAD
+The bundle records a complete history.
+The bundle uses this hash algorithm: sha1

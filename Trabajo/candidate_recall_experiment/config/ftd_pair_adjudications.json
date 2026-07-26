@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "evidence_class": "expert_ai_provisional_pair_adjudication",
+  "human_gold": false,
+  "construction_rule": "All four target-representative pairs from every FTD M0/M1 blind case were included before pair labels were assigned.",
+  "labels_by_case": {
+    "BLINDDOC-895857D00096": ["negativo_dificil", "negativo_dificil", "positivo_estricto", "positivo_estricto"],
+    "BLINDDOC-AC8FF9E52C0A": ["negativo_dificil", "negativo_dificil", "negativo_dificil", "negativo_dificil"],
+    "BLINDDOC-2FB70DA53028": ["positivo_macroprocesual", "positivo_macroprocesual", "positivo_macroprocesual", "positivo_macroprocesual"],
+    "BLINDDOC-5F6933EDC7B4": ["positivo_macroprocesual", "positivo_macroprocesual", "positivo_macroprocesual", "positivo_macroprocesual"],
+    "BLINDDOC-8F70F625D359": ["positivo_estricto", "positivo_estricto", "negativo_dificil", "negativo_dificil"],
+    "BLINDDOC-C2BE25D1D08F": ["positivo_macroprocesual", "positivo_macroprocesual", "negativo_dificil", "negativo_dificil"],
+    "BLINDDOC-71AA25BEA63A": ["negativo_dificil", "negativo_dificil", "negativo_dificil", "negativo_dificil"],
+    "BLINDDOC-7DB27950E54A": ["positivo_estricto", "positivo_estricto", "positivo_estricto", "positivo_estricto"],
+    "BLINDDOC-00817608C58E": ["negativo_dificil", "negativo_dificil", "negativo_dificil", "negativo_dificil"],
+    "BLINDDOC-C03011AD5824": ["positivo_estricto", "positivo_estricto", "negativo_dificil", "negativo_dificil"],
+    "BLINDDOC-237840C8D582": ["negativo_dificil", "negativo_dificil", "negativo_dificil", "negativo_dificil"],
+    "BLINDDOC-13D23323C67E": ["negativo_dificil", "negativo_dificil", "negativo_dificil", "negativo_dificil"],
+    "BLINDDOC-544896729750": ["negativo_dificil", "negativo_dificil", "negativo_dificil", "negativo_dificil"],
+    "BLINDDOC-CDB3DF3FEC18": ["positivo_estricto", "positivo_estricto", "positivo_estricto", "positivo_estricto"],
+    "BLINDDOC-B01F4DA82C69": ["positivo_estricto", "positivo_estricto", "positivo_estricto", "positivo_estricto"]
+  },
+  "label_definitions": {
+    "positivo_estricto": "Same explicit project, installation, contract, consultation, proceeding, or territorial controversy.",
+    "positivo_macroprocesual": "Same broad policy or territorial-sectoral process but not the same specific proceeding.",
+    "negativo_dificil": "Topically similar or institutionally similar documents concerning different explicit processes.",
+    "indeterminado": "Insufficient or conflicting evidence."
+  }
+}
+
