@@ -11,10 +11,10 @@ from typing import Iterable
 
 
 SOURCE_NAMES = (
+    "gpt5.6sol_github_public",
     "gpt5.6sol",
     "gpt5.6sol_v1_postcompetition",
     "gpt5.6sol_v2_m1_experimental",
-    "gpt5.6sol_github_public",
 )
 
 CACHE_PARTS = {".pytest_cache", "__pycache__", ".playwright-cli"}
@@ -70,7 +70,24 @@ def classify_destination(source_name: str, relative_path: Path) -> Path:
 
 
 def iter_source_files(source_root: Path) -> Iterable[tuple[Path, Path]]:
-    for path in sorted(source_root.rglob("*"), key=lambda item: str(item).lower()):
+    runtime_roots = {
+        "v1",
+        "phase2_replica",
+        "v2_m1_experimental",
+        "candidate_recall_experiment",
+        "common_benchmark",
+    }
+
+    def sort_key(item: Path) -> tuple[int, str]:
+        relative = item.relative_to(source_root)
+        first = relative.parts[0] if relative.parts else ""
+        if source_root.name == "gpt5.6sol_github_public":
+            priority = 0 if first in runtime_roots else 2 if first == "entrega_ftd_para_revision" else 1
+        else:
+            priority = 0
+        return priority, relative.as_posix().lower()
+
+    for path in sorted(source_root.rglob("*"), key=sort_key):
         if not path.is_file() or ".git" in path.relative_to(source_root).parts:
             continue
         yield path, path.relative_to(source_root)
@@ -209,4 +226,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

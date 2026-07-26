@@ -1,6 +1,10 @@
 from pathlib import Path
 
-from migrate_ftd import classify_destination, is_cache_path, migrate_sources
+from migrate_ftd import SOURCE_NAMES, classify_destination, is_cache_path, migrate_sources
+
+
+def test_published_frozen_workspace_has_canonical_precedence():
+    assert SOURCE_NAMES[0] == "gpt5.6sol_github_public"
 
 
 def test_classifies_original_workspaces_into_stable_runtime_layout():
@@ -63,6 +67,34 @@ def test_migration_keeps_one_canonical_copy_and_records_alias(tmp_path):
     assert result["records"][1]["status"] == "duplicate_alias"
 
 
+def test_public_runtime_copy_precedes_identical_delivery_copy(tmp_path):
+    public = tmp_path / "gpt5.6sol_github_public"
+    target = tmp_path / "FTD"
+    runtime = public / "v1" / "config"
+    delivery = public / "entrega_ftd_para_revision" / "v1" / "config"
+    runtime.mkdir(parents=True)
+    delivery.mkdir(parents=True)
+    (runtime / "selected.json").write_bytes(b"frozen\n")
+    (delivery / "selected.json").write_bytes(b"frozen\n")
+
+    result = migrate_sources(
+        source_roots=[public],
+        target=target,
+        write_manifests=False,
+    )
+
+    assert (target / "Trabajo/v1/config/selected.json").is_file()
+    assert not (
+        target / "Productos/entrega_ftd_para_revision/v1/config/selected.json"
+    ).exists()
+    delivery_record = next(
+        record
+        for record in result["records"]
+        if record["source_relative_path"].startswith("entrega_ftd_para_revision")
+    )
+    assert delivery_record["canonical_path"] == "Trabajo/v1/config/selected.json"
+
+
 def test_migration_preserves_conflicting_bytes_in_audited_conflict_path(tmp_path):
     first = tmp_path / "gpt5.6sol"
     public = tmp_path / "gpt5.6sol_github_public"
@@ -84,4 +116,3 @@ def test_migration_preserves_conflicting_bytes_in_audited_conflict_path(tmp_path
     assert (target / "Trabajo/v1/src/core.py").read_bytes() == b"current\n"
     assert conflict.read_bytes() == b"published\n"
     assert result["conflicts"] == 1
-
