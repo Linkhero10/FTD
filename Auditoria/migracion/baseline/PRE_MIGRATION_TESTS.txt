@@ -1,0 +1,39 @@
+FTD PRE-MIGRATION TEST BASELINE
+timestamp=2026-07-25T21:44:02.6234713-04:00
+.............................                                            [100%]
+============================== warnings summary ===============================
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37
+  C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+29 passed, 1 warning in 4.30s
+.........                                                                [100%]
+============================== warnings summary ===============================
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37
+  C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+tests/test_m0_m1_trajectories.py::test_m0_reproduces_frozen_v1_assignments
+  D:\Analisis conflictos\01_proyecto_universidad\09_metodologia\faro_model_research\competition\gpt5.6sol_v2_m1_experimental\tests\test_m0_m1_trajectories.py:136: FutureWarning: Mismatched null-like values None and nan found. In a future version, pandas equality-testing functions (e.g. assert_frame_equal) will consider these not-matching and raise.
+    pd.testing.assert_frame_equal(actual, frozen, check_exact=False, rtol=1e-13, atol=1e-13)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+9 passed, 2 warnings in 3.38s
+.......................                                                  [100%]
+============================== warnings summary ===============================
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37
+  C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+23 passed, 1 warning in 2.55s
+.........................                                                [100%]
+============================== warnings summary ===============================
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37
+  C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+25 passed, 1 warning in 0.91s
+exit_codes=v1:0,v2:0,candidate:0,benchmark:0
