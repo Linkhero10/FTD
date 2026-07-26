@@ -1,0 +1,61 @@
+review_item_id,reviewer_same_process,reviewer_confidence,reviewer_notes
+PAIR-0001,no,high,Bloqueo comunitario y acuerdo corporativo son procesos distintos.
+PAIR-0002,yes,high,Duplicado del mismo hecho.
+PAIR-0003,no,high,Cierre termoelectrico y cierre de fundicion Codelco son procesos distintos.
+PAIR-0004,yes,high,Mismo proceso Ovejera Sur.
+PAIR-0005,yes,medium,Mismo episodio territorial de intoxicacion y su respuesta inmediata.
+PAIR-0006,yes,high,Mismo proyecto hidrico de Codelco Andina.
+PAIR-0007,yes,high,Mismo proceso y hecho reportado.
+PAIR-0008,yes,high,Misma demanda judicial.
+PAIR-0009,yes,medium,Mismo proceso de consulta y contrato SQM-CORFO.
+PAIR-0010,yes,medium,El cierre de Ventanas forma parte explicita del plan de 40 acciones.
+PAIR-0011,yes,high,Mismo proceso y hecho reportado.
+PAIR-0012,yes,high,Mismo proceso y hecho reportado.
+PAIR-0013,yes,high,Mismo proceso y hecho reportado.
+PAIR-0014,yes,high,Duplicado del mismo hecho.
+PAIR-0015,no,high,Fundicion y central termoelectrica Ventanas II son instalaciones y procesos distintos.
+PAIR-0016,yes,medium,Mismo caso residual sobre Llanos de La Higuera fuera del universo sustantivo chileno.
+PAIR-0017,no,medium,Episodio especifico de Quintero y discusion generica de zonas de sacrificio.
+PAIR-0018,ambiguous,low,Oposicion y colaboracion en Maricunga podrian involucrar comunidades y etapas distintas.
+PAIR-0019,yes,medium,Mismo incidente asociado al proyecto eolico.
+PAIR-0020,no,medium,Proceso judicial por agua y bloqueo operativo son actuaciones distintas.
+PAIR-0021,yes,high,Mismo caso Los Pelambres-Camisa.
+PAIR-0022,yes,high,Mismo proceso y hecho reportado.
+PAIR-0023,yes,high,Mismo proceso judicial por contaminacion.
+PAIR-0024,yes,high,Duplicado del mismo hecho.
+PAIR-0025,yes,high,Duplicado del mismo hecho.
+PAIR-0026,yes,high,Mismo episodio de intoxicacion.
+PAIR-0027,yes,high,Duplicado del mismo hecho.
+PAIR-0028,yes,high,Mismo proyecto NovaAndino.
+PAIR-0029,no,high,Medidas judiciales por contaminacion y cierre de fundicion son procesos distintos.
+PAIR-0030,yes,high,Mismo proyecto hidrico de Codelco.
+PAIR-0031,yes,high,Mismo caso del parque Talinay y aves.
+PAIR-0032,yes,medium,Mismo episodio de contaminacion y respuesta regulatoria inmediata.
+PAIR-0033,no,high,Actuacion de CGE y consulta en el salar son procesos distintos.
+PAIR-0034,yes,medium,Mismo proceso de consulta indigena vinculado al agua.
+PAIR-0035,no,high,Cierre industrial y reporte parlamentario amplio no son el mismo proceso.
+PAIR-0036,no,high,Cierre industrial y estudio sanitario son procesos distintos.
+PAIR-0037,no,high,Critica al acuerdo y cambio operacional de uso de agua son procesos distintos.
+PAIR-0038,yes,high,Mismo procedimiento sancionatorio.
+PAIR-0039,no,high,Proyectos Kuska y Dominga son procesos distintos.
+PAIR-0040,yes,high,Mismo proyecto eolico Los Coihues.
+PAIR-0041,yes,high,Duplicado del riesgo y movilizacion por El Soldado-El Torito.
+PAIR-0042,yes,high,Duplicado del cierre de la consulta de Agua Amarga.
+PAIR-0043,no,high,Intoxicacion de 2022 y sanciones posteriores a ENAP-AES son actuaciones distintas.
+PAIR-0044,yes,high,Duplicado del rechazo al Parque Eolico Malleco.
+PAIR-0045,yes,high,Duplicado del caso hidroelectrico Neltume.
+PAIR-0046,yes,medium,Mismo programa publico; el cierre de Ventanas aparece como una de sus acciones.
+PAIR-0047,yes,high,Mismo ingreso ambiental de Rinconada Solar.
+PAIR-0048,yes,high,Misma conciliacion por dano al acuifero de Monturaqui.
+PAIR-0049,yes,high,Misma conciliacion Statkraft-Litueche.
+PAIR-0050,no,high,Episodio ENAP de 2018 y eventual cierre de Fundicion Ventanas en 2019 son distintos.
+PAIR-0051,no,medium,Movilizaciones territoriales separadas en 2021 y 2023.
+PAIR-0052,no,high,Suspension de Codelco Ventanas y limite anual de ENAP Concon son procesos distintos.
+PAIR-0053,yes,high,Duplicado de la movilizacion por derrame en Mejillones.
+PAIR-0054,no,high,Sanciones a ENAP-AES y declaracion sobre cierre de Fundicion Ventanas son procesos distintos.
+PAIR-0055,no,high,Disputa por acceso a estudio y plan de inversion de SQM son procesos distintos.
+PAIR-0056,yes,high,Duplicado del cierre de consulta indigena en Agua Amarga.
+PAIR-0057,yes,high,Misma sentencia contra Engie por la excentral Iquique.
+PAIR-0058,ambiguous,medium,La nota posterior evalua la estrategia anunciada en 2023 pero no describe una actuacion unica.
+PAIR-0059,yes,high,Mismo cierre de consulta para el acuerdo Codelco-SQM.
+PAIR-0060,no,high,Bloqueo comunitario y cronologia general del acuerdo Codelco-SQM son procesos distintos.

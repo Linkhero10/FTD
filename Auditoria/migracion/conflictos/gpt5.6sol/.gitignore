@@ -1,0 +1,4 @@
+.playwright-cli/
+**/__pycache__/
+.pytest_cache/
+test-run-initial.txt

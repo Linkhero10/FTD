@@ -1,0 +1,126 @@
+FTD FINAL TESTS PRE-CUTOVER
+timestamp=2026-07-25T21:59:30.3523009-04:00
+SUITE=D:\Analisis conflictos\01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\Trabajo\v1\tests
+.............................                                            [100%]
+============================== warnings summary ===============================
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37
+  C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+29 passed, 1 warning in 2.14s
+SUITE=D:\Analisis conflictos\01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\Trabajo\v2_m1_experimental\code\tests
+.........                                                                [100%]
+============================== warnings summary ===============================
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37
+  C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+tests/test_m0_m1_trajectories.py::test_m0_reproduces_frozen_v1_assignments
+  D:\Analisis conflictos\01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\Trabajo\v2_m1_experimental\code\tests\test_m0_m1_trajectories.py:137: FutureWarning: Mismatched null-like values None and nan found. In a future version, pandas equality-testing functions (e.g. assert_frame_equal) will consider these not-matching and raise.
+    pd.testing.assert_frame_equal(actual, frozen, check_exact=False, rtol=1e-13, atol=1e-13)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+9 passed, 2 warnings in 2.56s
+SUITE=D:\Analisis conflictos\01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\Trabajo\candidate_recall_experiment\tests
+.......................                                                  [100%]
+============================== warnings summary ===============================
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37
+  C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+23 passed, 1 warning in 1.85s
+SUITE=D:\Analisis conflictos\01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\Trabajo\common_benchmark\tests
+.........................                                                [100%]
+============================== warnings summary ===============================
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37
+  C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\site-packages\dateutil\tz\tz.py:37: DeprecationWarning: datetime.datetime.utcfromtimestamp() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.fromtimestamp(timestamp, datetime.UTC).
+    EPOCH = datetime.datetime.utcfromtimestamp(0)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+25 passed, 1 warning in 0.87s
+SUITE=D:\Analisis conflictos\01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\_FARO\tools\tests
+
+=================================== ERRORS ====================================
+_ ERROR collecting 01_proyecto_universidad/09_metodologia/faro_model_research/competition/FTD/_FARO/tools/tests/test_audit_ftd.py _
+ImportError while importing test module 'D:\Analisis conflictos\01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\_FARO\tools\tests\test_audit_ftd.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\_FARO\tools\tests\test_audit_ftd.py:4: in <module>
+    from audit_ftd import audit_manifest
+E   ModuleNotFoundError: No module named 'audit_ftd'
+_ ERROR collecting 01_proyecto_universidad/09_metodologia/faro_model_research/competition/FTD/_FARO/tools/tests/test_ftd_paths.py _
+ImportError while importing test module 'D:\Analisis conflictos\01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\_FARO\tools\tests\test_ftd_paths.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\_FARO\tools\tests\test_ftd_paths.py:3: in <module>
+    from shared.ftd_paths import FTDPaths, find_ftd_root
+E   ModuleNotFoundError: No module named 'shared'
+_ ERROR collecting 01_proyecto_universidad/09_metodologia/faro_model_research/competition/FTD/_FARO/tools/tests/test_migrate_ftd.py _
+ImportError while importing test module 'D:\Analisis conflictos\01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\_FARO\tools\tests\test_migrate_ftd.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Users\felip\AppData\Local\Programs\Python\Python313\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+01_proyecto_universidad\09_metodologia\faro_model_research\competition\FTD\_FARO\tools\tests\test_migrate_ftd.py:3: in <module>
+    from migrate_ftd import SOURCE_NAMES, classify_destination, is_cache_path, migrate_sources
+E   ModuleNotFoundError: No module named 'migrate_ftd'
+=========================== short test summary info ===========================
+ERROR 01_proyecto_universidad/09_metodologia/faro_model_research/competition/FTD/_FARO/tools/tests/test_audit_ftd.py
+ERROR 01_proyecto_universidad/09_metodologia/faro_model_research/competition/FTD/_FARO/tools/tests/test_ftd_paths.py
+ERROR 01_proyecto_universidad/09_metodologia/faro_model_research/competition/FTD/_FARO/tools/tests/test_migrate_ftd.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!
+3 errors in 0.23s
+{
+  "contract": {
+    "rows": 3742,
+    "embedding_dimensions": 1024,
+    "unique_ids": 3742,
+    "family_rows": 3742
+  },
+  "files": {
+    "corpus": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\01_bases_de_datos\\03_refiltro_api_qwen_y_base_actual\\06_base_actual_fusionada_3742_incluidas.csv",
+      "bytes": 50263462,
+      "sha256": "1caf340dfd44622df0998d7e94090a84c534587d1440d7002325f8e519e7ca2f"
+    },
+    "embeddings": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\04_embeddings\\01_embeddings_canonicos\\active_corpus_embeddings_3742.npz",
+      "bytes": 10953978,
+      "sha256": "04ea88ee67b6aaa3c76ebf1f913d41e097c52c160491e025e721fca018d0a2a5"
+    },
+    "embedding_manifest": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\04_embeddings\\01_embeddings_canonicos\\active_corpus_embeddings_3742.manifest.json",
+      "bytes": 2159,
+      "sha256": "8cefba4f6d1bbd514d4a2c65d4bc9db5128d27d3375fa83d58336cf953cd22e5"
+    },
+    "families": {
+      "path": "D:\\Analisis conflictos\\01_proyecto_universidad\\09_metodologia\\faro_model_research\\promoted_family_assignments.csv",
+      "bytes": 233361,
+      "sha256": "713ab29d4a2a176c9daaa89a4a134b0b6ba05677192297fdd3321d64a0ca0b8e"
+    }
+  }
+}
+{
+  "schema_version": 1,
+  "passed": true,
+  "records": 600,
+  "unique_canonical_hash_paths_checked": 239,
+  "counts": {
+    "canonical_copy": 210,
+    "duplicate_alias": 242,
+    "excluded_cache": 119,
+    "preserved_path_conflict": 29
+  },
+  "authorized_transformations": 9,
+  "errors": []
+}
+exit_codes=0,0,0,0,2,0,0

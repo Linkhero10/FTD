@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "change_scope": "path_resolution_only",
+  "scientific_parameters_modified": false,
+  "historical_bytes_preserved_in_git_bundles": true,
+  "transformations": {
+    "Trabajo/candidate_recall_experiment/scripts/build_candidate_recall_gold.py": {
+      "before_sha256": "e63cad1c71ca41cbd8282feff96d2061ab0bd9eddc27c12ac29a42373b06f030",
+      "after_sha256": "3b172f232a2bac61915ca1a0dfb1eae9219e05bc2024991af01a48e7eb7648be",
+      "change_class": "path_only_compatibility"
+    },
+    "Trabajo/candidate_recall_experiment/scripts/integrate_m0_m1_validation.py": {
+      "before_sha256": "01da6c82638f2963f43fe35aed31181cbcc615990fcd0b5f0851772a274514e0",
+      "after_sha256": "74fe8d7b19570451bdad0c16727b5109c0cc43a2fffa2e5c0ec2e28dfd8a90c5",
+      "change_class": "path_only_compatibility"
+    },
+    "Trabajo/candidate_recall_experiment/scripts/run_candidate_recall_experiment.py": {
+      "before_sha256": "f01c60bdf56e9ea3bc4c1c8003f1b1a2505416e44b6b583a3322d7e7df9c6f17",
+      "after_sha256": "9612cde797556953ef1c702ae7eca1197b3d66aab88473ee2203d3a42587b49b",
+      "change_class": "path_only_compatibility"
+    },
+    "Trabajo/candidate_recall_experiment/tests/conftest.py": {
+      "before_sha256": "34d2bae886259b4cb9c22a6bcae5fea275df4f8324cac8e3305753dd26ddaa4d",
+      "after_sha256": "fd5a9d5f3074280f0c5eb08b114c4909c28c5e3053b01c876f923e1990518d26",
+      "change_class": "path_only_compatibility"
+    },
+    "Trabajo/candidate_recall_experiment/tests/test_gold.py": {
+      "before_sha256": "359e7b64d5375ce9dd656e8715bafc428395ac15480d103130811c7948c84f8f",
+      "after_sha256": "3bda0c436fa3c3cd51525f38e4cdf075d56095443947361227eb9ea138a465ab",
+      "change_class": "path_only_compatibility"
+    },
+    "Trabajo/phase2_replica/integrate_independent_ai_adjudication.py": {
+      "before_sha256": "3dc528a40ba5e7e765049ccd60877833bbbe42b1f42785ae1acc67711bf4ef50",
+      "after_sha256": "14f0a29044be98466e11c69a55f38790f66b1dbe4f7a96f77fd547eaf8b3e8af",
+      "change_class": "path_only_compatibility"
+    },
+    "Trabajo/v1/run_ftd_core.py": {
+      "before_sha256": "8b82db79cde05ab338b147cbaa5f37d1acc9c55f3d2bedcd8a0ff940912fa872",
+      "after_sha256": "c1a1718145fd2a426b25839133c91ab28165c31d8d2e40c010e3ed6db7eb2c61",
+      "change_class": "path_only_compatibility"
+    },
+    "Trabajo/v2_m1_experimental/code/run_m0_m1.py": {
+      "before_sha256": "8408f73753bf776b95f0a54c1e4ffdc0a23c0f9e6fe4c29383b409364544766f",
+      "after_sha256": "200a7017e6a44acaaf58a7ff5673dae5f08ce077c06fac23d31b152b284d5db7",
+      "change_class": "path_only_compatibility"
+    },
+    "Trabajo/v2_m1_experimental/code/tests/test_m0_m1_trajectories.py": {
+      "before_sha256": "becb1c91705053a7b5ad58e9e778eb466aec3a840d48f7f772d75a243aeeaec0",
+      "after_sha256": "cb8023b4a88488c655d093aad7a7226fcd4c573e5b9df81c8b6b55714f039ac1",
+      "change_class": "path_only_compatibility"
+    }
+  }
+}

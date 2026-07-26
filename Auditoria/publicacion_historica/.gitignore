@@ -1,0 +1,6 @@
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc
+v2_m1_experimental/sealed_review/*.json
+v2_m1_experimental/sealed_review/*.csv
+
